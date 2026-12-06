@@ -1,0 +1,36 @@
+# Mélenchon Citations
+
+Un site ultra moderne de citations de Jean-Luc Mélenchon, **uniquement issues de ses discours**, chacune reliée à l'extrait vidéo où il la prononce.
+
+## Vision du produit
+
+| Fonction | Description |
+|---|---|
+| **Citation du jour** | Une citation mise en avant chaque jour (même citation pour tous les visiteurs ce jour-là). |
+| **Citation au hasard** | Un onglet qui tire une citation aléatoire à chaque clic. |
+| **Extrait vidéo** | Quand c'est possible, la vidéo démarre et s'arrête exactement sur la citation (lecteur YouTube intégré avec `start` / `end`). |
+| **Source vérifiable** | Chaque citation indique le discours, le lieu, la date et un lien vers la vidéo complète à l'instant exact. |
+
+### Règles éditoriales
+
+- **Seulement des discours** : meetings, conférences, interventions au Parlement (Assemblée nationale, Parlement européen, Sénat), discours publics. Pas de tweets, pas de livres, pas de citations « attribuées » sans source.
+- **Mot pour mot** : le texte affiché correspond à ce qui est dit dans la vidéo (vérifié à l'écoute avant publication).
+- **Sourcé et horodaté** : aucune citation sans vidéo ou sans compte rendu officiel.
+- **Pas de sortie de contexte** : chaque citation est relue par un humain avant d'être publiée.
+
+## État du projet
+
+1. ✅ Vision consignée (ce fichier) et discussion d'origine : [`docs/discussion.md`](docs/discussion.md)
+2. ✅ Recherche sur les outils de téléchargement et de transcription : [`docs/rapport-outils-transcription.md`](docs/rapport-outils-transcription.md)
+3. ⏳ Constitution de la base de discours (en attente de validation de la méthode)
+4. ⏳ Extraction et validation des citations
+5. ⏳ Développement du site
+
+## Structure prévue
+
+```
+docs/        rapport, décisions, discussion
+pipeline/    scripts d'inventaire, téléchargement audio, transcription, extraction (à venir)
+data/        catalogue des vidéos et citations validées (JSON) ; l'audio n'est pas versionné
+site/        le site web (à venir)
+```

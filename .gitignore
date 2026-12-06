@@ -1,0 +1,7 @@
+audio/
+subs/
+*.opus
+*.wav
+*.m4a
+.env
+__pycache__/
