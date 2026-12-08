@@ -128,8 +128,10 @@ const Lecteur = (() => {
     yt.playVideo();
   }
   function revoir() {
+    if (!c) return;
     if (!ouvert) return ouvrir();
     $("#video").classList.remove("termine");
+    if (secours) return iframeSecours(); // recharger l'iframe = repartir du début de l'extrait
     if (!pret) return;
     chauffe = false;
     libre = false;
@@ -189,7 +191,14 @@ ${location.origin}/c/${cit.id}` });
   }
 
   /* ---------- Ouvrir / fermer ---------- */
+  let secours = false;     // l'API YouTube n'a pas pu se charger : simple iframe
+  function iframeSecours() {
+    secours = true;
+    $("#ytLecteur").outerHTML = `<iframe id="ytLecteur" src="https://www.youtube-nocookie.com/embed/${c.video}?start=${c.debut}&end=${c.fin}&autoplay=1&rel=0&modestbranding=1&playsinline=1" title="Extrait : ${echappe(c.titre)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  }
+
   function ouvrir() {
+    if (!c) return;
     ouvert = true;
     const v = $("#video");
     v.classList.remove("replie", "termine");
@@ -203,9 +212,7 @@ ${location.origin}/c/${cit.id}` });
       yt.unMute();
       yt.loadVideoById({ videoId: c.video, startSeconds: c.debut });
     })
-      .catch(() => {
-        $("#ytLecteur").outerHTML = `<iframe id="ytLecteur" src="https://www.youtube-nocookie.com/embed/${c.video}?start=${c.debut}&end=${c.fin}&autoplay=1&rel=0&modestbranding=1" title="Extrait : ${echappe(c.titre)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-      });
+      .catch(() => { if (ouvert) iframeSecours(); });
   }
   function fermer() {
     ouvert = false;
