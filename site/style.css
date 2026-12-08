@@ -116,6 +116,32 @@ kbd { padding: 2px 7px; border-radius: 6px; border: 1px solid var(--bord); backg
 .histo a small { color: var(--pale); font-size: 12px; }
 .histo .surprise { padding: 18px 20px; border-radius: 18px; border: 1px dashed var(--bord); color: var(--pale); }
 
+/* Glisser */
+.carte { touch-action: pan-y; }
+.astuce-mobile { display: none; margin-top: 18px; color: var(--pale); font-size: 13px; text-align: center; }
+
+/* Jeu « Le mot manquant » */
+.jeu-score { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.jeu-score span { padding: 7px 13px; border-radius: 999px; background: var(--carte); border: 1px solid var(--bord); font-weight: 800; font-size: 14px; }
+.jeu-score .serie { color: #ffb020; }
+.jeu-texte .trou { display: inline-block; min-width: 4.5ch; border-bottom: .12em dashed var(--rose); color: transparent; animation: pulse 1.6s ease-in-out infinite; }
+.jeu-texte .trou.bon, .jeu-texte .trou.faux { min-width: 0; }
+.jeu-texte .trou.bon { color: #34e08a; border-color: #34e08a; animation: none; }
+.jeu-texte .trou.faux { color: var(--rouge); border-color: var(--rouge); animation: none; }
+@keyframes pulse { 50% { border-color: transparent; } }
+.jeu-choix { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.jeu-choix button { position: relative; padding: 18px 16px 18px 46px; border-radius: 18px; border: 1px solid var(--bord); background: var(--carte); font-weight: 800; font-size: 19px; text-align: left; transition: transform .15s, background .2s, border-color .2s; }
+.jeu-choix button::before { content: attr(data-n); position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 22px; height: 22px; border-radius: 7px; background: rgba(255,255,255,.1); font-size: 12px; display: grid; place-items: center; color: var(--pale); }
+.jeu-choix button:hover:not(:disabled) { transform: translateY(-2px); border-color: var(--rose); }
+.jeu-choix button:disabled { cursor: default; opacity: .55; }
+.jeu-choix button.bon { background: #12623d; border-color: #34e08a; opacity: 1; }
+.jeu-choix button.faux { background: #6b1323; border-color: var(--rouge); opacity: 1; }
+.jeu-fin { margin-top: 10px; padding: clamp(24px, 5vw, 44px); border-radius: var(--rayon); background: var(--carte); border: 1px solid var(--bord); text-align: center; animation: entre .4s ease; }
+.jeu-fin .note { font-family: Anton, sans-serif; font-size: clamp(64px, 14vw, 120px); line-height: 1; }
+.jeu-fin .verdict { font-size: 22px; font-weight: 800; margin: 10px 0 20px; }
+.jeu-fin .actions { justify-content: center; }
+a.btn { text-decoration: none; display: inline-block; }
+
 /* ===== Mode mème ===== */
 body.meme { --rayon: 8px; }
 body.meme .fond i:nth-child(1) { background: #ff0; }
@@ -148,6 +174,10 @@ body.meme .logo { font-family: "Comic Sans MS", cursive; color: #ffe600; text-sh
   .guillemet { font-size: 180px; top: -30px; }
   .actions .btn { flex: 1 1 auto; }
   .astuce { display: none; }
+  .astuce-mobile { display: block; }
+  .onglets { gap: 2px; padding: 4px; }
+  .onglets a { font-size: 12.5px; padding: 9px 2px; white-space: nowrap; flex: 1 1 auto; }
+  .jeu-choix button { font-size: 17px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

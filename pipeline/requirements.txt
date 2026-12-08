@@ -1,2 +1,4 @@
 yt-dlp[default]>=2026.11.23
 deno>=2.3
+pillow  # aperçus de partage (partage.py)
+tzdata  # fuseau Europe/Paris sous Windows

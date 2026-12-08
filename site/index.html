@@ -10,6 +10,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="Une citation de Mélenchon par jour, tirée de ses discours, avec l'extrait vidéo.">
 <meta name="theme-color" content="#0b0710">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tribun">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✊</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +32,7 @@
     <a href="#/hasard" data-vue="hasard">Au hasard</a>
     <a href="#/toutes" data-vue="toutes">Toutes</a>
     <a href="#/historique" data-vue="historique">Historique</a>
+    <a href="#/jeu" data-vue="jeu">Jeu</a>
   </nav>
   <button class="meme-btn" id="memeBtn" aria-pressed="false" title="Mode mème (M)">
     <span class="pastille"></span> Mode mème
@@ -58,7 +64,8 @@
 
     <div class="contexte" id="contexte" hidden></div>
     <div class="video" id="video" hidden></div>
-    <p class="astuce">Raccourcis : <kbd>Espace</kbd> au hasard · <kbd>M</kbd> mode mème · <kbd>V</kbd> extrait</p>
+    <p class="astuce">Raccourcis : <kbd>Espace</kbd> ou <kbd>→</kbd> au hasard · <kbd>←</kbd> précédente · <kbd>M</kbd> mode mème · <kbd>V</kbd> extrait</p>
+    <p class="astuce-mobile">Glisse la carte ← pour une autre citation, → pour revenir.</p>
   </section>
 
   <section id="vueToutes" class="vue" hidden>
@@ -75,6 +82,22 @@
     <p class="intro">Chaque jour, une citation. Elle reste ici pour toujours : tu peux retrouver celle de n'importe quel jour.</p>
     <ol class="histo" id="histo"></ol>
   </section>
+  <section id="vueJeu" class="vue" hidden>
+    <h2 class="titre-vue">Le mot manquant</h2>
+    <p class="intro">Un mot a disparu de la citation. Retrouve-le ! 10 questions, toutes tirées des discours.</p>
+    <div class="jeu-score" id="jeuScore"></div>
+    <article class="carte jeu-carte" id="jeuCarte">
+      <blockquote class="texte jeu-texte" id="jeuTexte"></blockquote>
+      <footer class="source" id="jeuSource" hidden></footer>
+    </article>
+    <div class="jeu-choix" id="jeuChoix"></div>
+    <div class="actions" id="jeuSuite" hidden>
+      <button class="btn principal" id="jeuSuivant">Suivante →</button>
+      <a class="btn" id="jeuVoir">▶ Voir l'extrait</a>
+    </div>
+    <div class="jeu-fin" id="jeuFin" hidden></div>
+    <p class="astuce">Raccourcis : <kbd>1</kbd> à <kbd>4</kbd> pour répondre · <kbd>Entrée</kbd> question suivante</p>
+  </section>
 </main>
 
 <footer class="bas">
@@ -85,5 +108,6 @@
 
 <div class="toast" id="toast" role="status"></div>
 <script src="app.js"></script>
+<script src="jeu.js"></script>
 </body>
 </html>

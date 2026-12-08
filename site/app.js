@@ -245,16 +245,57 @@ function grille() {
   }).join("") || `<p class="intro">${theme === "♥ Favoris" ? "Pas encore de favori : clique sur ♡ sous une citation." : "Aucune citation ne correspond."}</p>`;
 }
 
+/* ---------- Glisser (mobile) et flèches ---------- */
+const nouvelleAuHasard = () => { location.hash = `#/hasard/${encodeURIComponent(C[auHasard()].id)}`; };
+function sortir(sens, puis) {
+  const carte = $("#carte");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return puis();
+  carte.style.transition = "transform .22s ease-in, opacity .22s ease-in";
+  carte.style.transform = `translateX(${sens * 110}%) rotate(${sens * 8}deg)`;
+  carte.style.opacity = "0";
+  setTimeout(() => {
+    puis();
+    carte.style.transition = "none";
+    carte.style.transform = `translateX(${-sens * 40}%)`;
+    requestAnimationFrame(() => {
+      carte.style.transition = "transform .3s cubic-bezier(.2,.8,.2,1), opacity .3s";
+      carte.style.transform = ""; carte.style.opacity = "";
+    });
+  }, 200);
+}
+const suivante = () => sortir(-1, nouvelleAuHasard);
+const precedente = () => sortir(1, () => history.back());
+function glisser() {
+  const carte = $("#carte");
+  let x0 = null, y0 = 0, dx = 0;
+  carte.addEventListener("touchstart", (e) => { if (e.touches.length !== 1) return; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; dx = 0; carte.style.transition = "none"; }, { passive: true });
+  carte.addEventListener("touchmove", (e) => {
+    if (x0 === null) return;
+    dx = e.touches[0].clientX - x0;
+    if (Math.abs(dx) < Math.abs(e.touches[0].clientY - y0)) return;
+    carte.style.transform = `translateX(${dx}px) rotate(${dx / 30}deg)`;
+  }, { passive: true });
+  carte.addEventListener("touchend", () => {
+    if (x0 === null) return;
+    x0 = null;
+    if (dx < -70) suivante();
+    else if (dx > 70) precedente();
+    else { carte.style.transition = "transform .25s"; carte.style.transform = ""; }
+  });
+}
+
 /* ---------- Navigation ---------- */
 function route() {
   const [, vue = "jour", n] = location.hash.split("/");
   document.querySelectorAll(".onglets a").forEach((a) => a.classList.toggle("actif", a.dataset.vue === (vue === "c" ? "" : vue)));
-  const toutes = vue === "toutes", histo = vue === "historique";
+  const toutes = vue === "toutes", histo = vue === "historique", jeu = vue === "jeu";
   $("#vueToutes").hidden = !toutes;
   $("#vueHisto").hidden = !histo;
-  $("#vueCitation").hidden = toutes || histo;
+  $("#vueJeu").hidden = !jeu;
+  $("#vueCitation").hidden = toutes || histo || jeu;
   if (toutes) { grille(); return; }
   if (histo) { historique(); return; }
+  if (jeu) { if (window.Jeu) Jeu.ouvrir(); return; }
   const i = trouve(n);
   const jourDe = (k) => Object.keys(CAL).filter((j) => CAL[j] === C[k].id && j <= jourParis()).sort().pop();
   if (vue === "hasard") {
@@ -290,7 +331,7 @@ async function demarrer() {
   const discours = new Set(C.map((c) => c.video)).size;
   $("#stats").textContent = `${C.length} citations tirées de ${discours} discours`;
   $("#voir").onclick = voirExtrait;
-  $("#autre").onclick = () => { location.hash = `#/hasard/${encodeURIComponent(C[auHasard()].id)}`; };
+  $("#autre").onclick = suivante;
   $("#partager").onclick = partager;
   $("#telecharger").onclick = telecharger;
   $("#fav").onclick = basculerFavori;
@@ -300,11 +341,17 @@ async function demarrer() {
   $("#filtre").oninput = grille;
   document.addEventListener("keydown", (e) => {
     if (e.target.matches("input, textarea") || e.ctrlKey || e.metaKey || e.altKey) return;
-    if (e.code === "Space") { e.preventDefault(); location.hash = `#/hasard/${encodeURIComponent(C[auHasard()].id)}`; }
+    if (!$("#vueJeu").hidden) return; // le jeu a ses propres raccourcis
+    const surCitation = !$("#vueCitation").hidden;
+    if (e.code === "Space" && surCitation) { e.preventDefault(); suivante(); }
+    else if (e.key === "ArrowRight" && surCitation) suivante();
+    else if (e.key === "ArrowLeft" && surCitation) precedente();
     else if (e.key === "m" || e.key === "M") basculerMeme();
     else if ((e.key === "v" || e.key === "V") && !$("#vueCitation").hidden) voirExtrait();
   });
   window.addEventListener("hashchange", route);
+  glisser();
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("/sw.js").catch(() => {});
   basculerMeme(modeMeme);
   route();
 }

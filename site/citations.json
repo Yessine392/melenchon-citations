@@ -111,6 +111,7 @@
  {
   "id": "eoUZOlUtZeE-3019",
   "themes": [
+   "Fun",
    "Monde"
   ],
   "avant": "Écoutez les gens on le sait tous la beauté est le seul bien gratuit dont dispose encore une âme des yeux pour admirer l'horizon sans qu'on sache pourquoi et c'est le spectacle de la mer qui rien qu'à la regarder vous ramène la paix dans le cœur.",
@@ -126,6 +127,7 @@
  {
   "id": "eoUZOlUtZeE-4033",
   "themes": [
+   "Fun",
    "Peuple",
    "Riches et pauvres"
   ],
@@ -351,6 +353,7 @@
  {
   "id": "PfNNlBhukBk-1059",
   "themes": [
+   "Fun",
    "Riches et pauvres"
   ],
   "avant": "Vous entendez mesdames, messieurs les puissants et d'une manière générale, il y en a vraiment peu de parmi vous qui servent à quelque chose intuitué.",
@@ -443,6 +446,7 @@
  {
   "id": "sBvVfHxcJp4-4528",
   "themes": [
+   "Fun",
    "Riches et pauvres",
    "France"
   ],
@@ -523,6 +527,7 @@
  {
   "id": "UnqRe3RVYtY-2064",
   "themes": [
+   "Fun",
    "Peuple",
    "Riches et pauvres",
    "Monde",
@@ -541,6 +546,7 @@
  {
   "id": "UnqRe3RVYtY-2253",
   "themes": [
+   "Fun",
    "Lutte"
   ],
   "avant": "Il y a une brochure qui est en ligne qui s'appelle Comment faire.",
@@ -635,6 +641,7 @@
  {
   "id": "xZoKroZbxbA-2542",
   "themes": [
+   "Fun",
    "Monde",
    "Lutte"
   ],
@@ -763,6 +770,7 @@
  {
   "id": "9MxbK3UKLAM-801",
   "themes": [
+   "Fun",
    "France",
    "Monde"
   ],
@@ -1101,6 +1109,7 @@
  {
   "id": "fqcZOo4JJhA-126",
   "themes": [
+   "Fun",
    "Divers"
   ],
   "avant": "Je vous ai déjà dit de pas faire ça.",
@@ -1133,6 +1142,7 @@
  {
   "id": "g_n9ZbaceEA-4237",
   "themes": [
+   "Fun",
    "Peuple"
   ],
   "avant": "Voilà, c'est ça la différence.",
@@ -1181,6 +1191,7 @@
  {
   "id": "tu_ztOwoojQ-304",
   "themes": [
+   "Fun",
    "France",
    "Monde"
   ],
@@ -1197,6 +1208,7 @@
  {
   "id": "tu_ztOwoojQ-1324",
   "themes": [
+   "Fun",
    "Riches et pauvres"
   ],
   "avant": "Tu as trouvé ça où ?",
@@ -1353,6 +1365,7 @@
  {
   "id": "mAqSImdoNus-2584",
   "themes": [
+   "Fun",
    "Paix et guerre"
   ],
   "avant": "Et bien lorsqu'il y aura le gouvernement des insoumis, nous en ferons de même.",
@@ -1445,5 +1458,745 @@
   "fin": 1790,
   "titre": "Meeting de Jean-Luc Mélenchon à Charleville-Mézières",
   "date": "2025-12-04"
+ },
+ {
+  "id": "0rr1DG3eOho-3162",
+  "themes": [
+   "Lutte"
+  ],
+  "avant": "Nous avons été accusés de tout, d'apologie du terrorisme, nous avons eu droit à des amendes, nous avons eu droit à des poursuites, à des menaces de mort, à des saccages de nos bâtiments, mais nous n'avons pas cédé, si bien que c'est pour ça que nous sommes là.",
+  "apres": "Il faut qu'il y ait des courageux d'abord pour dire non et tenir bon.",
+  "texte": "Si on ne résiste pas à la première, on ne résiste jamais.",
+  "brut": "Parce que si on ne résiste pas à la première euh, on ne résiste jamais.",
+  "video": "0rr1DG3eOho",
+  "debut": 3160,
+  "fin": 3169,
+  "titre": "Meeting avec Bally Bagayoko, Eric Coquerel et Jean-Luc Mélenchon à Saint-Denis !",
+  "date": "2026-03-11"
+ },
+ {
+  "id": "0rr1DG3eOho-5792",
+  "themes": [
+   "République",
+   "Lutte"
+  ],
+  "avant": "C'est par réalisme politique.",
+  "apres": "Notre combat, c'est celui de la vie elle-même contre la mort.",
+  "texte": "Nous devons vaincre par les urnes, parce qu'il n'y a pas de République sans républicains, il n'y a pas de révolution citoyenne sans citoyens et sans révolutionnaires.",
+  "brut": "Nous devons vaincre par les urnes parce que il y a pas de République sans républicains, il y a pas de révolution citoyenne sans citoyens et sans révolutionnaires.",
+  "video": "0rr1DG3eOho",
+  "debut": 5790,
+  "fin": 5804,
+  "titre": "Meeting avec Bally Bagayoko, Eric Coquerel et Jean-Luc Mélenchon à Saint-Denis !",
+  "date": "2026-03-11"
+ },
+ {
+  "id": "1dkY_JVFx9I-2486",
+  "themes": [
+   "République",
+   "Lutte"
+  ],
+  "avant": "La France se reformule au fil des saisons du temps.",
+  "apres": "en France, continuité ou rupture dans cette patrie commune, la volonté politique commande toujours à présent.",
+  "texte": "En deux siècles, nous avons vécu sous deux dynasties, deux empires, cinq Républiques, et nous avons fait cinq révolutions.",
+  "brut": "En deux siècles, nous avons vécu sous deux dynasties, deux empires, cinq Républiques et nous avons fait cinq révolutions.",
+  "video": "1dkY_JVFx9I",
+  "debut": 2484,
+  "fin": 2500,
+  "titre": "🔴 Meeting de Jean-Luc Mélenchon à Saint-Denis",
+  "date": "2026-06-07"
+ },
+ {
+  "id": "1lpTaP3XlpY-2200",
+  "themes": [
+   "Paix et guerre"
+  ],
+  "avant": "Et de toute cette violence, il n'est résulté rien d'autre que d'autres violences, encore de la guerre, encore de la souffrance sans fin.",
+  "apres": "On enlèvera sa foi religieuse si vous en avez une à aucun d'entre vous par la force.",
+  "texte": "La violence et la guerre ne peuvent rien contre la liberté de conscience.",
+  "brut": "Car la violence et la guerre ne peuvent rien contre la liberté de conscience.",
+  "video": "1lpTaP3XlpY",
+  "debut": 2198,
+  "fin": 2208,
+  "titre": "Meeting avec Jean-Luc Mélenchon, Imane El Hamzaoui, Jérôme Legavre et Nezha Barhandi",
+  "date": "2025-10-16"
+ },
+ {
+  "id": "1lpTaP3XlpY-4463",
+  "themes": [
+   "Fun",
+   "Riches et pauvres",
+   "France",
+   "Monde"
+  ],
+  "avant": "Ça n'a rien remplacé.",
+  "apres": "Ils sont comme ça.",
+  "texte": "Nous avons, nous, en France, des capitalistes parmi les plus trouillards du monde, qui n'investissent pas […] dans la production.",
+  "brut": "Et nous avons nous en France des capitalistes les plus trouillards du monde qui n'investissent pas en rond dans la production.",
+  "video": "1lpTaP3XlpY",
+  "debut": 4461,
+  "fin": 4472,
+  "titre": "Meeting avec Jean-Luc Mélenchon, Imane El Hamzaoui, Jérôme Legavre et Nezha Barhandi",
+  "date": "2025-10-16"
+ },
+ {
+  "id": "1lpTaP3XlpY-5306",
+  "themes": [
+   "Peuple",
+   "Monde"
+  ],
+  "avant": "Pourquoi serions-nous devenus ce peuple-là ?",
+  "apres": "Et nous qui avons la liberté de le faire, nous ne le ferions pas.",
+  "texte": "Aucun autre peuple du monde n'accepte ça sans se rebeller.",
+  "brut": "Aucun autre peuple du monde n'accepte ça sans se rebeller.",
+  "video": "1lpTaP3XlpY",
+  "debut": 5304,
+  "fin": 5313,
+  "titre": "Meeting avec Jean-Luc Mélenchon, Imane El Hamzaoui, Jérôme Legavre et Nezha Barhandi",
+  "date": "2025-10-16"
+ },
+ {
+  "id": "1lpTaP3XlpY-5965",
+  "themes": [
+   "Fun",
+   "Monde",
+   "Lutte"
+  ],
+  "avant": "Nous sommes leur ennemi utile disent-il.",
+  "apres": "Ah ben non, pas tout à fait.",
+  "texte": "C'est-à-dire que tout le monde est d'accord : on n'aime pas les insoumis.",
+  "brut": "C'est-à-dire tout le monde est d'accord qu'on aime pas les insoumis.",
+  "video": "1lpTaP3XlpY",
+  "debut": 5963,
+  "fin": 5970,
+  "titre": "Meeting avec Jean-Luc Mélenchon, Imane El Hamzaoui, Jérôme Legavre et Nezha Barhandi",
+  "date": "2025-10-16"
+ },
+ {
+  "id": "7l-OzKOGhwA-861",
+  "themes": [
+   "République"
+  ],
+  "avant": "La perception de la nécessité des besoins nécessite la démocratie, c'est-à-dire la capacité pour les gens de dire ce dont ils ont besoin et de structures de base dans lesquelles ils peuvent le dire.",
+  "apres": "Pas de démocratie, pas de collectivisme.",
+  "texte": "La démocratie n'est pas, comme je l'ai entendu dire dans ma jeunesse, une sorte de concession qu'on ferait à la bourgeoisie, mais au contraire une condition de l'accomplissement du collectivisme.",
+  "brut": "C'est pourquoi la démocratie n'est pas comme je l'ai entendu dire dans ma jeunesse une sorte de concession qu'on ferait à la bourgeoisie pour ne pas lui être trop désagréable, mais au contraire une condition de l'accomplissement du collectivisme.",
+  "video": "7l-OzKOGhwA",
+  "debut": 859,
+  "fin": 875,
+  "titre": "Nous construisons une alternative par le combat intellectuel",
+  "date": "2026-04-10"
+ },
+ {
+  "id": "9rvQhMbLY-o-4649",
+  "themes": [
+   "Fun",
+   "Riches et pauvres",
+   "France"
+  ],
+  "avant": "Donc nous sommes capables, alors je vais vous régler d'encre leur fichi budget et leurs autres trouvailles.",
+  "apres": "C'est pas pareil.",
+  "texte": "Ils disent : « La France vit au-dessus de ses moyens. » Non, non : c'est les riches qui vivent au-dessus de nos moyens.",
+  "brut": "On va faire des économies et les braves gens se disent \"Ben oui, on a trop dépensé.\" Ils disent \"La France vit au-dessus de ses moyens.\" Non, non, c'est les riches qui vivent au-dessus de nos moyens.",
+  "video": "9rvQhMbLY-o",
+  "debut": 4647,
+  "fin": 4661,
+  "titre": "Meeting de Jean-Luc Mélenchon à Charleville-Mézières",
+  "date": "2025-12-04"
+ },
+ {
+  "id": "Bt9716Hmfi4-3379",
+  "themes": [
+   "Lutte"
+  ],
+  "avant": "Pendant 3 siècles, on a acheté et vendu des êtres humains.",
+  "apres": "Il a fallu qu'ils s'en libèrent eux-mêmes et qu'il crée la première République d'esclaves affranchis pour que arrive à Paris avec un an de retard parce qu'il fallait arriver des gentilles qui étaient remplis de bateaux espagnols et anglais qui en voulaient au français et qu'il arrive à la convention nationale et qu'il cherche quelqu'un qui veuille bien s'occuper avec lui de la question de l'esclavage et il tombe sur un type de la sarte qui s'appelle le vasseur et le vasseur lui ça tombe bien il en a entendu parler vu que son oncle était un aigrier et qu'il l'avait déshérité parce que lui était pas d'accord pour qu'on esclavagisse les gens.",
+  "texte": "Pendant trois siècles, ces êtres humains se sont tout le temps révoltés, tout le temps insoumis, et ont gagné leur liberté, parce qu'elle ne leur a pas été offerte, accordée par les maîtres.",
+  "brut": "Et pendant 3 siècles, ces êtres humains se sont tout le temps révoltés, tout le temps insoumis et ont gagné leur liberté parce qu'elle ne leur a pas été offerte, accordée par les maîtres.",
+  "video": "Bt9716Hmfi4",
+  "debut": 3377,
+  "fin": 3398,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Guillaume Lescaut à Aubervilliers !",
+  "date": "2026-02-03"
+ },
+ {
+  "id": "Bt9716Hmfi4-5690",
+  "themes": [
+   "Lutte"
+  ],
+  "avant": "Voilà les messages que je suis venu vous porter.",
+  "apres": "Pourquoi ?",
+  "texte": "La résistance des parlementaires insoumis, c'est votre dignité.",
+  "brut": "La résistance des parlementaires insoumis, c'est votre dignité.",
+  "video": "Bt9716Hmfi4",
+  "debut": 5688,
+  "fin": 5697,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Guillaume Lescaut à Aubervilliers !",
+  "date": "2026-02-03"
+ },
+ {
+  "id": "dpA5WXkiTIU-2621",
+  "themes": [
+   "Fun",
+   "France"
+  ],
+  "avant": "Vous avez carrément les manives de masse avec des gens parce que c'est passé d'Amérique latine ensuite au Maghreb.",
+  "apres": "Dégage !",
+  "texte": "Alors, en Tunisie, en français, s'il vous plaît : dégage !",
+  "brut": "Alors, en Tunisie, en français, s'il vous plaît, dégage !",
+  "video": "dpA5WXkiTIU",
+  "debut": 2619,
+  "fin": 2627,
+  "titre": "« Nouveau peuple, nouvelle gauche » - Conférence de Jean-Luc Mélenchon",
+  "date": "2025-10-03"
+ },
+ {
+  "id": "fqcZOo4JJhA-2658",
+  "themes": [
+   "Monde",
+   "Lutte"
+  ],
+  "avant": "qu'à chaque étape de la lutte, on se sente plus fort parce qu'on a le sentiment d'avoir agi du bon côté avec la bonne méthode et fait avancer.",
+  "apres": "Et bien là, il en va de même.",
+  "texte": "Pendant ces vingt mois de lutte contre le génocide, nous avons eu chaque samedi la certitude, quoi qu'on ait dit de nous, que nous étions du bon côté de l'histoire, du côté de l'humanité.",
+  "brut": "Comme pendant ces 20 mois de lutte contre le génocide, nous avons eu chaque samedi la certitude, quoi qu'on ait dit de nous, que nous étions du bon côté de l'histoire, que nous étions du côté de l'humanité.",
+  "video": "fqcZOo4JJhA",
+  "debut": 2656,
+  "fin": 2674,
+  "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
+  "date": "2025-08-29"
+ },
+ {
+  "id": "fqcZOo4JJhA-4503",
+  "themes": [
+   "Fun",
+   "Divers"
+  ],
+  "avant": "Et pourtant, ils en usent et abusent pour faire peur.",
+  "apres": "Voilà qui est intéressant à observer dans les grosses voitures noires comme en Grèce sans doute la Troï pour leur acheter des pierres, on aura au moins on saura quoi faire.",
+  "texte": "Ils vous disent : « Le FMI arrive, le FMI va venir ! » Ah ah !",
+  "brut": "Ils vous disent \"Le FMI arrive, le FMI va venir.\" Ahah !",
+  "video": "fqcZOo4JJhA",
+  "debut": 4501,
+  "fin": 4511,
+  "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
+  "date": "2025-08-29"
+ },
+ {
+  "id": "fqcZOo4JJhA-6752",
+  "themes": [
+   "France",
+   "Monde"
+  ],
+  "avant": "Mais la France ne participera pas à la guerre.",
+  "apres": "C'est sa position dans le numérique.",
+  "texte": "La puissance de la France, c'est le talent de ses intellectuels, c'est sa culture, ce sont ses ingénieurs, c'est sa science, c'est sa position de première puissance spatiale européenne, de deuxième territoire maritime du monde.",
+  "brut": "La puissance de la France, c'est le talent de ses intellectuels, c'est sa culture, ce sont ses ingénieurs, c'est sa science, c'est sa position de première puissance spatiale européenne, c'est sa position de deuxè territoire maritime du monde.",
+  "video": "fqcZOo4JJhA",
+  "debut": 6750,
+  "fin": 6773,
+  "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
+  "date": "2025-08-29"
+ },
+ {
+  "id": "GWtpqIVyqo8-2293",
+  "themes": [
+   "Riches et pauvres",
+   "France",
+   "Monde",
+   "Lutte"
+  ],
+  "avant": "C'est être insoumis à sa à sa cupidité.",
+  "apres": "Comment peut-on gouverner ce pays sans blémir à l'idée que 2000 enfants couchent dans la rue que 300000 personnes n'ont pas de toit qu'une personne doit attendre jusqu'à 10 ans pour avoir un appartement à HLM.",
+  "texte": "C'est être insoumis non seulement au capitalisme, mais au monde qu'il représente : à la manière de vivre, à l'indifférence à la souffrance des autres qu'il manifeste en permanence.",
+  "brut": "C'est être insoumis non seulement au capitalisme mais au monde qu'il représente à la manière de vivre à l'indifférence à la souffrance des autres qu'il manifeste en permanence.",
+  "video": "GWtpqIVyqo8",
+  "debut": 2291,
+  "fin": 2307,
+  "titre": "Macron doit s’en aller, au peuple de décider ! Discours de Jean-Luc Mélenchon à la Braderie de Lille",
+  "date": "2025-09-06"
+ },
+ {
+  "id": "Hi1A5E2mqH8-5899",
+  "themes": [
+   "Paix et guerre"
+  ],
+  "avant": "Donc c'est à ça, pas de faire des gargarismes sur la défense européenne.",
+  "apres": "Ceux qui préparent la guerre n'auront pas la paix.",
+  "texte": "On nous a d'abord vendu l'Europe comme étant l'Europe de la paix, puis l'Europe qui nous protège, ensuite ça a été l'Europe de la défense, et maintenant […] l'Europe de la guerre.",
+  "brut": "Vous vous rappelez qu'on nous a d'abord vendu l'Europe comme étant l'Europe de la paix, puis l'Europe qui nous protège, ensuite ça a été l'Europe de la défense et maintenant nous l'a rendu à l'Europe de la guerre.",
+  "video": "Hi1A5E2mqH8",
+  "debut": 5897,
+  "fin": 5911,
+  "titre": "Meeting à Toulouse avec Jean-Luc Mélenchon, François Piquemal, Ada Colau et Anissa Benyoub",
+  "date": "2026-01-22"
+ },
+ {
+  "id": "JqCNpXXTDhI-6376",
+  "themes": [
+   "France",
+   "Monde"
+  ],
+  "avant": "Ce remède, c'est le référendum révocatoire.",
+  "apres": "Et quoi qu'il arrive, je fais ceci, je dis cela, il n'y a pas de sanction.",
+  "texte": "La France n'appartiendra plus jamais à une seule personne qui décide contre tout le monde.",
+  "brut": "La France n'appartiendra plus jamais à une seule personne qui décide contre tout le monde.",
+  "video": "JqCNpXXTDhI",
+  "debut": 6374,
+  "fin": 6384,
+  "titre": "Nous pouvons tout changer ! - Meeting à Saint-Pierre-Des-Corps",
+  "date": "2025-11-16"
+ },
+ {
+  "id": "mAqSImdoNus-3560",
+  "themes": [
+   "Paix et guerre",
+   "France"
+  ],
+  "avant": "Car la France n'y survivrait pas.",
+  "apres": "Elle serait instantanément détruite parce que frapper en un point qui la vaincrait immédiatement.",
+  "texte": "Je n'aime pas parler comme ça, je l'ai déjà dit, mais la France ne peut pas mener une guerre nucléaire.",
+  "brut": "Je n'aime pas parler comme ça, je l'ai déjà dit, mais la France ne peut pas mener une guerre nucléaire.",
+  "video": "mAqSImdoNus",
+  "debut": 3558,
+  "fin": 3568,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Sébastien Delogu à Marseille !",
+  "date": "2026-03-07"
+ },
+ {
+  "id": "mAqSImdoNus-4641",
+  "themes": [
+   "Peuple",
+   "Riches et pauvres"
+  ],
+  "avant": "Le Front National a voté contre.",
+  "apres": "Et les ennemis du peuple ont voté contre.",
+  "texte": "Le peuple veut la taxe Zucman, pour que les riches commencent à payer leur part de l'effort que le pays doit faire.",
+  "brut": "Le peuple veut l'attaque Zucman pour que les riches commencent à payer leur part de l'effort que le pays doit faire.",
+  "video": "mAqSImdoNus",
+  "debut": 4639,
+  "fin": 4649,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Sébastien Delogu à Marseille !",
+  "date": "2026-03-07"
+ },
+ {
+  "id": "MbVZEF1om6E-5403",
+  "themes": [
+   "Riches et pauvres",
+   "Lutte"
+  ],
+  "avant": "C'est pourquoi le besoin de s'instruire continuellement, de suivre, pas se faire abrutir euh par des flots d'infos euh comme je vois sans déverser, mais avoir une grille de lecture qui permet de comprendre.",
+  "apres": "Vous vous vivez pour autre chose, chacun d'entre nous vit pour autre chose, pour son bonheur, pour la réussite de sa famille, pour celle de ses enfants, mais certains ne vivent que pour le profit.",
+  "texte": "La lutte centrale dans la société, c'est la lutte pour l'appropriation des richesses.",
+  "brut": "La lutte centrale dans la société, c'est la lutte pour l'appropriation des richesses.",
+  "video": "MbVZEF1om6E",
+  "debut": 5401,
+  "fin": 5410,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Mehmet Ozguner à Bondy !",
+  "date": "2026-03-04"
+ },
+ {
+  "id": "MbVZEF1om6E-5448",
+  "themes": [
+   "Riches et pauvres"
+  ],
+  "avant": "Je ne supporte pas de voir des gens et vous non plus réduits à la mendicité en France.",
+  "apres": "Je ne supporte pas qu'il y ait tant de gens à la rue qui n'ont aucun toit, à peine leurs mains à se mettre au-dessus de la tête, qu'il y ait des enfants qui ne mangent pas et qui sont à la rue.",
+  "texte": "Je ne supporte pas de savoir qu'il y a un million de pauvres de plus dans ce grand pays si riche, qui n'a jamais été aussi riche de son histoire.",
+  "brut": "Je ne supporte pas de savoir qu'il y a 1 million de pauvres de plus dans ce grand pays si riche qui n'a jamais été aussi riche de son histoire.",
+  "video": "MbVZEF1om6E",
+  "debut": 5446,
+  "fin": 5458,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Mehmet Ozguner à Bondy !",
+  "date": "2026-03-04"
+ },
+ {
+  "id": "MbVZEF1om6E-7237",
+  "themes": [
+   "Peuple",
+   "Paix et guerre"
+  ],
+  "avant": "Halte à la course au néant.",
+  "apres": "La force de la France c'est l'esprit des Lumières.",
+  "texte": "Devant tous les peuples qui s'en porteront garants, déclarons la paix sur terre, unilatéralement.",
+  "brut": "Devant tous les peuples qui s'en porteront garants, déclarons la paix sur terre, unilatéralement.",
+  "video": "MbVZEF1om6E",
+  "debut": 7235,
+  "fin": 7248,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Mehmet Ozguner à Bondy !",
+  "date": "2026-03-04"
+ },
+ {
+  "id": "MJSjtM8p4R0-5485",
+  "themes": [
+   "République",
+   "Paix et guerre"
+  ],
+  "avant": "Autrement dit, si comme l'ont décidé les Russes et les Américains, les frontières doivent changer entre l'Ukraine et la Russie, notre position est que la population concernée par ce changement de tracé de frontière doit pouvoir voter.",
+  "apres": "Par conséquent, nous n'acceptons pas que Netaniau est décidé de créer une zone tampon dans le Libran Sud.",
+  "texte": "La démocratie doit être au service de la diplomatie et de la fin des guerres.",
+  "brut": "La démocratie doit être au service de la diplomatie et de la fin des guerres.",
+  "video": "MJSjtM8p4R0",
+  "debut": 5483,
+  "fin": 5493,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Sophia Chikirou à Paris !",
+  "date": "2026-03-09"
+ },
+ {
+  "id": "MJSjtM8p4R0-6804",
+  "themes": [
+   "Fun",
+   "France",
+   "Lutte"
+  ],
+  "avant": "Ça leur fera chaud au cœur.",
+  "apres": "Et en France, il y a le code du commerce.",
+  "texte": "Je dis à monsieur Bardella : non, monsieur Bardella, il n'y a pas qu'à Cuba et au Venezuela ; il y a un autre pays catastrophique peuplé de communistes et d'insoumis : la France.",
+  "brut": "Mais je dis à monsieur Bardella, non monsieur Bardella, il y a pas qu'à Cuba et au Venezuela, il y a un autre pays catastrophique peuplé de communiste et d'insoumis, la France.",
+  "video": "MJSjtM8p4R0",
+  "debut": 6802,
+  "fin": 6818,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Sophia Chikirou à Paris !",
+  "date": "2026-03-09"
+ },
+ {
+  "id": "oiTzU8-XyLE-3858",
+  "themes": [
+   "Fun",
+   "Lutte"
+  ],
+  "avant": "Voilà.",
+  "apres": "Alors en vieillissant, comme vous le savez, chères madames, chers monsieurs, on se calme hein.",
+  "texte": "Insoumis un jour, insoumis toujours. Sauf ceux qui se calment.",
+  "brut": "Insoumis un jour, insoumis toujours, sauf ceux qui se calment.",
+  "video": "oiTzU8-XyLE",
+  "debut": 3856,
+  "fin": 3865,
+  "titre": "Meeting avec Jean-Luc Mélenchon, Anaïs Belouassa-Cherifi et Florestan Groult à Lyon !",
+  "date": "2026-02-26"
+ },
+ {
+  "id": "SiEw3LGHqAA-2308",
+  "themes": [
+   "Fun",
+   "Monde",
+   "Lutte"
+  ],
+  "avant": "Mais la base qui nous est commune, c'est notre programme et aussi notre manière d'être.",
+  "apres": "Alors donc on peut dire que ça vient de loin.",
+  "texte": "Des fois, pour rigoler, je dis : de toute façon, tout le monde commence insoumis, parce que la première chose que vous faites quand votre mère vous met au monde, c'est de crier et de fermer le poing.",
+  "brut": "Des fois, pour rigoler, je dis de toute façon tout le monde commence à insoumis parce que la première chose que vous faites quand votre mère vous met au monde, c'est de crier et de fermer le point.",
+  "video": "SiEw3LGHqAA",
+  "debut": 2306,
+  "fin": 2318,
+  "titre": "Meeting avec Jean-Luc Mélenchon, Omar Yaqoob, Saran Diakité et Abdelkrim Kordjani à Creil !",
+  "date": "2026-02-12"
+ },
+ {
+  "id": "SiEw3LGHqAA-6019",
+  "themes": [
+   "Lutte"
+  ],
+  "avant": "Quand on est à l'entreprise, on va au syndicat et ainsi de suite.",
+  "apres": "Bon, faut que j'aille à ma conclusion.",
+  "texte": "Si vous ne luttez pas, il ne se passera rien, jamais.",
+  "brut": "Si vous luttez pas, il se passera rien jamais.",
+  "video": "SiEw3LGHqAA",
+  "debut": 6017,
+  "fin": 6025,
+  "titre": "Meeting avec Jean-Luc Mélenchon, Omar Yaqoob, Saran Diakité et Abdelkrim Kordjani à Creil !",
+  "date": "2026-02-12"
+ },
+ {
+  "id": "p4T6m8yj0bw-3472",
+  "themes": [
+   "Paix et guerre"
+  ],
+  "avant": "Dans le coin, vous êtes servis.",
+  "apres": "Nous la voulons pas.",
+  "texte": "Alors non, autant le redire tout de suite : la guerre, jamais.",
+  "brut": "Alors non, autant le redire tout de suite, la guerre, jamais.",
+  "video": "p4T6m8yj0bw",
+  "debut": 3470,
+  "fin": 3479,
+  "titre": "Allocution des vœux 2026 à Villeurbanne avec Gabriel Amard",
+  "date": "2026-01-09"
+ },
+ {
+  "id": "p4T6m8yj0bw-3887",
+  "themes": [
+   "Fun",
+   "Peuple",
+   "République"
+  ],
+  "avant": "Et l'indépendance, c'est pas qu'une affaire militaire.",
+  "apres": "C'est en tout il faut avoir une vision d'ensemble et ça n'est pas par héroïsme idéologique que nous parlons si souvent fermement.",
+  "texte": "L'indépendance, c'est de pouvoir produire les biens essentiels sans lesquels notre peuple ne peut pas vivre : des carottes, des poireaux, et aussi des moyens de se défendre à la première agression.",
+  "brut": "L'indépendance, c'est de pouvoir produire les biens essentiels sans lesquels notre peuple ne peut pas vivre, des carottes, des poireaux et aussi des moyens de se défendre à la première agression.",
+  "video": "p4T6m8yj0bw",
+  "debut": 3885,
+  "fin": 3900,
+  "titre": "Allocution des vœux 2026 à Villeurbanne avec Gabriel Amard",
+  "date": "2026-01-09"
+ },
+ {
+  "id": "tu_ztOwoojQ-2688",
+  "themes": [
+   "Peuple",
+   "France"
+  ],
+  "avant": "Je ne sais pas de quoi est fait le futur où l'on appelle sur nous tant de mauvais coups, mais je vous demande de vous en souvenir.",
+  "apres": "Si nous devions gouverner demain matin, et bien nous saurions quoi faire.",
+  "texte": "Ne doutez pas un instant de votre capacité, comme peuple de France, à relever tous les défis.",
+  "brut": "Ne doutez pas un instant de votre capacité comme peuple de France à relever tous les défis, y compris celui-ci.",
+  "video": "tu_ztOwoojQ",
+  "debut": 2686,
+  "fin": 2698,
+  "titre": "Meeting « Macron, destitution ! » à la Fête de l'Humanité",
+  "date": "2025-09-13"
+ },
+ {
+  "id": "tu_ztOwoojQ-3886",
+  "themes": [
+   "Fun",
+   "Peuple",
+   "Monde"
+  ],
+  "avant": "Alors, c'est pas le sujet parce que il y a un peuple, il y a pas que des États-majors en train de tripoter des accords, il y a un peuple qui est là.",
+  "apres": "C'est ce qu'il a fait la dernière fois, non ?",
+  "texte": "Et ce peuple, il est capable de dire bernique à tout le monde.",
+  "brut": "Et ce peuple, il est capable de dire Bernique à tout le monde.",
+  "video": "tu_ztOwoojQ",
+  "debut": 3884,
+  "fin": 3892,
+  "titre": "Meeting « Macron, destitution ! » à la Fête de l'Humanité",
+  "date": "2025-09-13"
+ },
+ {
+  "id": "tu_ztOwoojQ-4770",
+  "themes": [
+   "Peuple",
+   "Égalité et racisme"
+  ],
+  "avant": "la 6e République et l'horizon révolutionnaire que nous vous proposons parce que tout a changé et je vous demande de prendre confiance dans tout ce qui a changé si vous savez porter sa parole.",
+  "apres": "Et ceci est une force quand 1/ tr d'entre nous, c'est être étranger au lieu de 1/ 10.",
+  "texte": "Tout a changé, parce que nous sommes un peuple bien plus mélangé que nous ne l'avons jamais été à aucune étape précédente de notre histoire.",
+  "brut": "Tout a changé parce que nous sommes un peuple bien plus mélangé que nous ne l'avons jamais été à aucune étape précédente de notre histoire.",
+  "video": "tu_ztOwoojQ",
+  "debut": 4768,
+  "fin": 4780,
+  "titre": "Meeting « Macron, destitution ! » à la Fête de l'Humanité",
+  "date": "2025-09-13"
+ },
+ {
+  "id": "tu_ztOwoojQ-5051",
+  "themes": [
+   "Monde",
+   "Lutte"
+  ],
+  "avant": "Tout à l'heure, je vous ai dit, j'espère vous avoir aidé.",
+  "apres": "Et maintenant, voilà par quoi je vais conclure.",
+  "texte": "L'acte le plus révolutionnaire est une vision claire du monde tel qu'il est réellement.",
+  "brut": "L'acte le plus révolutionnaire est une vision claire du monde telle qu'il est réellement.",
+  "video": "tu_ztOwoojQ",
+  "debut": 5049,
+  "fin": 5058,
+  "titre": "Meeting « Macron, destitution ! » à la Fête de l'Humanité",
+  "date": "2025-09-13"
+ },
+ {
+  "id": "Uk3Pj2i0vIY-7073",
+  "themes": [
+   "Paix et guerre"
+  ],
+  "avant": "Sauf là, il faut voter la censure avec nous parce que vous êtes comme nous, on l'espère, contre l'économie d'armement parce que ceux qui préparent la guerre auront la guerre.",
+  "apres": "Si tu veux la paix, organise la paix, négocie, discute, accepte de parler à ton ennemi en te disant que c'est parce qu'il est ton ennemi que tu es en train de faire un compromis avec lui.",
+  "texte": "Il n'est pas vrai que si tu veux la paix, il faut préparer la guerre.",
+  "brut": "Il n'est pas vrai que si tu veux la paix, prépare la guerre.",
+  "video": "Uk3Pj2i0vIY",
+  "debut": 7071,
+  "fin": 7079,
+  "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique aux #Amfis2025",
+  "date": "2025-08-22"
+ },
+ {
+  "id": "VcJnWpmMoAI-3281",
+  "themes": [
+   "Paix et guerre",
+   "France",
+   "Monde"
+  ],
+  "avant": "Il existe par l'ONU.",
+  "apres": "Nous devons la protéger, la défendre, la respecter queles que soient ses imperfections et ses blocages.",
+  "texte": "L'ONU est l'enfant des souffrances terribles de l'humanité dans deux guerres mondiales.",
+  "brut": "et l'ONU est l'enfant des souffrances terribles de l'humanité dans deux guerres mondiales.",
+  "video": "VcJnWpmMoAI",
+  "debut": 3279,
+  "fin": 3290,
+  "titre": "Meeting pour la 6e République et la Paix avec Jean-Luc Mélenchon, Alma Dufour et Maxime Da Silva",
+  "date": "2025-06-11"
+ },
+ {
+  "id": "VcJnWpmMoAI-3397",
+  "themes": [
+   "Fun",
+   "Peuple"
+  ],
+  "avant": "La honte.",
+  "apres": "Nous sommes là pour ça.",
+  "texte": "Nous, nous voulons être instrumentalisés par la colère du peuple.",
+  "brut": "Nous, nous voulons être instrumentalisés par la colère du peuple.",
+  "video": "VcJnWpmMoAI",
+  "debut": 3395,
+  "fin": 3404,
+  "titre": "Meeting pour la 6e République et la Paix avec Jean-Luc Mélenchon, Alma Dufour et Maxime Da Silva",
+  "date": "2025-06-11"
+ },
+ {
+  "id": "vj0nzZttl80-432",
+  "themes": [
+   "Paix et guerre",
+   "Monde"
+  ],
+  "avant": "Cela signifie que nous n'acceptons plus d'être dirigé par des gens qui cèdent et se croient très intelligents à répéter des formules dont ils ne comprennent même plus le sens et qui disent \"Si tu veux la paix, prépare la guerre.\" Non, si tu prépares la guerre, tu auras la guerre.",
+  "apres": "Car c'est toujours le plus fort qui gagne.",
+  "texte": "La guerre ne provoque rien d'autre que de la guerre encore, des rancœurs, de la haine, des revanches, et ainsi irait le monde, de violence en violence, et toujours soumis au plus fort.",
+  "brut": "Et la guerre ne provoque rien d'autre que de la guerre encore, des rancœurs, de la haine, des revanches et ainsi irait le monde de nouveau de violence en violence et toujours soumis au plus fort.",
+  "video": "vj0nzZttl80",
+  "debut": 430,
+  "fin": 449,
+  "titre": "Trump/Venezuela - La servilité produit la guerre.",
+  "date": "2026-01-03"
+ },
+ {
+  "id": "vPLGuPOwHVs-6777",
+  "themes": [
+   "Fun",
+   "Riches et pauvres",
+   "France",
+   "Lutte"
+  ],
+  "avant": "Regardez l'épaisseur de leur ignorance, de leur incapacité.",
+  "apres": "Ah l'ISF leur fait horreur.",
+  "texte": "Le MEDEF, qui devrait s'appeler Mouvement des actionnaires de France, vu qu'il passe le plus clair de son temps à lutter contre les impôts […] sur les entreprises.",
+  "brut": "Le MDEF qui devrait s'appeler mouvement des actionnaires de France, vu qu'il passe le plus clair de son temps à essayer de lutter contre les impôts sur les ménages et pas sur les entreprises.",
+  "video": "vPLGuPOwHVs",
+  "debut": 6775,
+  "fin": 6790,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Yassin Zeghli à Argenteuil",
+  "date": "2026-02-07"
+ },
+ {
+  "id": "vPLGuPOwHVs-7523",
+  "themes": [
+   "Riches et pauvres"
+  ],
+  "avant": "Pourquoi les gens pauvres sont-ils encore plus pauvres ?",
+  "apres": "Comment avez-vous mené si mal nos affaires que nous voici expulsés de toute l'Afrique ?",
+  "texte": "Pourquoi les riches, qui ne savent plus quoi faire de leur fric à part de la spéculation, en ont-ils toujours davantage ?",
+  "brut": "Pourquoi les riches qui ne savent plus quoi faire de leur fric à part de la spéculation en ont-ils toujours davantage ?",
+  "video": "vPLGuPOwHVs",
+  "debut": 7521,
+  "fin": 7532,
+  "titre": "Meeting avec Jean-Luc Mélenchon et Yassin Zeghli à Argenteuil",
+  "date": "2026-02-07"
+ },
+ {
+  "id": "W4i9JAKvyu0-2314",
+  "themes": [
+   "Fun",
+   "Peuple",
+   "Riches et pauvres"
+  ],
+  "avant": "Vous savez des pauvres il y en a toujours eu et des riches aussi.",
+  "apres": "Et ils ne font pas le lien entre l'idée que s'il y a des pauvres c'est parce qu'il y a des riches.",
+  "texte": "Vous avez même des gens qui se croient intelligents, disant : « Moi, c'est pas qu'il y ait des riches qui me dérange, c'est qu'il y ait des pauvres. » Et ils ne font pas le lien : s'il y a des pauvres, c'est parce qu'il y a des riches.",
+  "brut": "Et vous avez même des gens qui se croient intelligents disant moi c'est pas qu'il y a des riches qui me dérangent c'est qu'il y a des pauvres.",
+  "video": "W4i9JAKvyu0",
+  "debut": 2312,
+  "fin": 2327,
+  "titre": "Conférence de presse de Jean-Luc Mélenchon face aux nouveaux médias",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "W4i9JAKvyu0-5532",
+  "themes": [
+   "France",
+   "Lutte"
+  ],
+  "avant": "Ce pays est à nous comme aux autres.",
+  "apres": "Nous avons appris ça, on n pas découvert nous dans notre bureau.",
+  "texte": "Ça, c'est l'idée révolutionnaire, parce que ça transforme une souffrance en une fierté.",
+  "brut": "Alors ça c'est l'idée révolutionnaire parce que ça transforme une souffrance en une fierté.",
+  "video": "W4i9JAKvyu0",
+  "debut": 5530,
+  "fin": 5540,
+  "titre": "Conférence de presse de Jean-Luc Mélenchon face aux nouveaux médias",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "YjwTugNGLaQ-395",
+  "themes": [
+   "Divers"
+  ],
+  "avant": "Point numéro 1, la langue est à ceux qui la parlent et aujourd'hui la masse la plus importante de ceux qui la parlent ne vivent pas en France, loin de là.",
+  "apres": "Peur de perdre ceci, peur d'être envahi par cela.",
+  "texte": "Dans le néolibéralisme, l'unique valeur qui est mise en partage, c'est la peur.",
+  "brut": "Et dès lors, j'invite mes compatriotes à une vision plus réaliste de leur rapport au monde et non pas pour craindre comme toujours, car dans le néolibéralisme, l'unique valeur qui est mise en partage, c'est la peur.",
+  "video": "YjwTugNGLaQ",
+  "debut": 393,
+  "fin": 411,
+  "titre": "La francophonie est un espace de créolisation",
+  "date": "2025-06-23"
+ },
+ {
+  "id": "zGVTGnzGBMc-2165",
+  "themes": [
+   "Paix et guerre",
+   "Monde"
+  ],
+  "avant": "Quand on craint que quelque chose se produise on intervient avant pour faire une guerre préventive.",
+  "apres": "C'est d'ailleurs pour ça qu'il y a des lois c'est pour ça qu'il y a un droit international et c'est pour ça que ce droit ne se marchande pas.",
+  "texte": "Si nous faisons des guerres préventives avec tous ceux que nous détestons et qui nous font du mal, tout le monde va être en guerre contre tout le monde.",
+  "brut": "Si nous faisons des guerres préventives avec tous ceux que nous détestons et qui nous font du mal tout le monde va être en guerre contre tout le monde.",
+  "video": "zGVTGnzGBMc",
+  "debut": 2163,
+  "fin": 2175,
+  "titre": "Conférence de Jean-Luc Mélenchon sur la situation géopolitique au Proche-Orient",
+  "date": "2025-06-18"
+ },
+ {
+  "id": "zGVTGnzGBMc-3646",
+  "themes": [
+   "Peuple",
+   "République",
+   "Égalité et racisme"
+  ],
+  "avant": "Alors, cette culture, elle elle jaillit ici, elle jaillit là, mais elle est irrépressible.",
+  "apres": "Tout le monde râle, personne n'est d'accord, et cetera, mais à la fin, là-dessus, oui.",
+  "texte": "Notre peuple, c'est le peuple de la liberté, égalité, fraternité.",
+  "brut": "Notre peuple, c'est le peuple de la liberté, égalité, fraternité.",
+  "video": "zGVTGnzGBMc",
+  "debut": 3644,
+  "fin": 3653,
+  "titre": "Conférence de Jean-Luc Mélenchon sur la situation géopolitique au Proche-Orient",
+  "date": "2025-06-18"
+ },
+ {
+  "id": "zGVTGnzGBMc-4461",
+  "themes": [
+   "Fun",
+   "Peuple",
+   "Monde"
+  ],
+  "avant": "?",
+  "apres": "C'est un peu plus profond et un peu plus compliqué.",
+  "texte": "Il faut quand même, de temps à autre, regarder les autres peuples en pensant que leur contribution à l'histoire universelle de l'humanité n'est pas celle que croient quatre ou cinq néocolonialistes et deux ou trois fachos.",
+  "brut": "Donc, faut quand même de temps à autre regarder les autres peuples en pensant que leur contribution à l'histoire universelle de l'humanité est pas celle que croient quatre ou cinq néocolonialistes et deux ou trois fachos.",
+  "video": "zGVTGnzGBMc",
+  "debut": 4459,
+  "fin": 4475,
+  "titre": "Conférence de Jean-Luc Mélenchon sur la situation géopolitique au Proche-Orient",
+  "date": "2025-06-18"
  }
 ]

@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 R = pathlib.Path(__file__).resolve().parent.parent
 CIT = R / "site" / "citations.json"
 CAL = R / "site" / "calendrier.json"
-JOURS_AVANCE = 90
+JOURS_AVANCE = 400
 DEBUT = {"2026-12-08": "G_SLHQgnbGk-6412"}  # citation affichée ce jour-là avant la création du calendrier
 
 
