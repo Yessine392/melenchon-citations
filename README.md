@@ -34,3 +34,13 @@ pipeline/    scripts d'inventaire, téléchargement audio, transcription, extrac
 data/        catalogue des vidéos et citations validées (JSON) ; l'audio n'est pas versionné
 site/        le site web (à venir)
 ```
+
+## Lancer le pipeline (étape sous-titres)
+
+YouTube bloque les serveurs cloud : ces scripts se lancent depuis un ordinateur personnel (Windows, Mac ou Linux, Python 3.11+).
+
+```bash
+pip install -r pipeline/requirements.txt
+python pipeline/inventaire.py            # -> data/catalogue.json (aucun téléchargement de média)
+python pipeline/sous_titres.py --premiers 10   # -> data/transcripts/<id>.json et .txt
+```

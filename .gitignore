@@ -5,3 +5,4 @@ subs/
 *.m4a
 .env
 __pycache__/
+data/subs_bruts/
