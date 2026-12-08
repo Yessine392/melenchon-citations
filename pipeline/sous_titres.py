@@ -87,6 +87,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--premiers", type=int, default=0)
     p.add_argument("--ids", nargs="*", default=[])
+    p.add_argument("--pause", type=float, default=8, help="secondes entre deux vidéos")
     a = p.parse_args()
     ids = list(a.ids)
     if a.premiers:
@@ -102,8 +103,11 @@ def main():
             res = convertir(vid, info, manuels)
             print(f"[{i}/{len(ids)}] {vid} : " + (f"{len(res['segments'])} segments ({res['source']})" if res else "aucun sous-titre"))
         except Exception as exc:
-            print(f"[{i}/{len(ids)}] {vid} : ERREUR {exc}")
-        time.sleep(8)
+            print(f"[{i}/{len(ids)}] {vid} : ERREUR {exc}", flush=True)
+            if "429" in str(exc) or "not a bot" in str(exc):
+                print("YouTube limite les requêtes : arrêt. Relancer plus tard, les vidéos faites sont sautées.", flush=True)
+                break
+        time.sleep(a.pause)
 
 
 if __name__ == "__main__":
