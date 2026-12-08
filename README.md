@@ -47,4 +47,10 @@ python pipeline/sous_titres.py --premiers 10   # -> data/transcripts/<id>.json e
 
 ## Le site
 
-En ligne : https://tribun-du-jour.vercel.app. Code dans `site/` (index.html, app.js, style.css, citations.json). Les citations sont choisies avec `pipeline/selection.py`.
+En ligne : https://tribun-du-jour.vercel.app. Code dans `site/`.
+
+- **Citation du jour** : fixée à l'avance dans `site/calendrier.json` (jours passés jamais modifiés = historique). Priorité aux discours les plus récents, jamais le même discours deux jours de suite.
+- **Historique**, **thèmes**, **favoris** (dans le navigateur), **contexte** (phrase avant / après), **mode mème**.
+- **Aperçus de partage** : `site/c/<id>.html` + image `site/og/<id>.jpg`, pour que WhatsApp, X, etc. affichent la citation.
+
+Ajouter des citations : les mettre dans `CHOIX` (`pipeline/selection.py`), puis `python pipeline/construire.py`, puis redéployer.

@@ -9,6 +9,22 @@ Usage : python pipeline/candidats.py && python pipeline/selection.py
 """
 import json
 import pathlib
+import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from candidats import phrases  # noqa: E402
+
+THEMES = {
+    "Peuple": r"peuple|populaire|gens",
+    "République": r"républi|démocrat|référendum|constitution|liberté, égalité|pouvoir",
+    "Paix et guerre": r"guerre|paix|otan|envahi|armes|militaire",
+    "Égalité et racisme": r"racis|égal|xénophob|mélang|couleur|religion",
+    "Riches et pauvres": r"riche|pauvre|argent|capital|actionnaire|patron|sacrifice|impôt",
+    "France": r"france|français|patrie|nation",
+    "Monde": r"monde|humanité|international|langue|kanak|planète",
+    "Lutte": r"lutte|résist|révolution|insoumis|combat|mouvement|dégagiste",
+}
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 CANDIDATS = RACINE / "data" / "candidats.jsonl"
@@ -65,6 +81,50 @@ CHOIX = [
     ("ZdXVMq-_Cwk", 414, "Voilà comment la France est grande, voilà comment son peuple est fort : être les partisans de la paix."),
     ("ZdXVMq-_Cwk", 591, "Liberté, égalité, fraternité : voilà notre message universel à nous, notre langue de paix, de justice."),
     ("9MxbK3UKLAM", 801, "En France, on a l'habitude de dire une bêtise qui se porte très bien dans le beau monde : il faut d'abord produire avant de distribuer."),
+    # --- Ajout du 8 décembre : 48 nouveaux discours ---
+    ("-udVtPMgeHk", 607, "Gloire à la lutte : seule la lutte fait vivre et tient debout."),
+    ("-udVtPMgeHk", 433, "Le peuple français, le voici, il est devant vous."),
+    ("3wEX-7q9l5o", 325, "La révolution n'est pas un processus aveugle d'agitation."),
+    ("7l-OzKOGhwA", 65, "À jamais est indépassable la formule d'après laquelle il n'y a pas de forme plus élevée du bonheur que de comprendre ce qui se passe pour pouvoir y trouver sa place."),
+    ("7l-OzKOGhwA", 235, "Notre tâche, celle de notre génération politique, est d'éviter qu'il y ait besoin d'une guerre mondiale pour construire le nouvel ordre géopolitique."),
+    ("GWtpqIVyqo8", 2124, "En démocratie, et quand on est vraiment démocrate, il ne faut pas seulement être capable de respecter la victoire, il faut aussi être capable d'accepter de perdre."),
+    ("GWtpqIVyqo8", 266, "Oui, la France est entrée dans une nouvelle saison dégagiste."),
+    ("Hi1A5E2mqH8", 2951, "Rappelez-vous qu'être Français, ce n'est rien d'autre que de proclamer pour soi-même et pour les autres : liberté, égalité, fraternité."),
+    ("Hi1A5E2mqH8", 5909, "Ceux qui préparent la guerre n'auront pas la paix."),
+    ("Hi1A5E2mqH8", 6161, "La paix est une méthode politique, celle du non-alignement."),
+    ("Hi1A5E2mqH8", 4899, "Le peuple kanak, dans le dictionnaire de 1953, il était écrit « peuple en voie de disparition ». Il est toujours là."),
+    ("KWpGgsROkPk", 3345, "Quand vous préparez la guerre, vous avez la guerre, vous n'avez pas la paix."),
+    ("Uk3Pj2i0vIY", 554, "La crise de ce monde est l'opportunité d'en inventer un plus beau, un meilleur, ouvert à l'humanité."),
+    ("Uk3Pj2i0vIY", 4623, "Leur monde est fini, un autre monde est né, il faut lui donner le pouvoir."),
+    ("Uk3Pj2i0vIY", 3682, "L'émancipation du peuple sera l'œuvre du peuple lui-même."),
+    ("VYi3oSnUrn0", 702, "L'obéissance ne se suffit jamais à elle-même comme motif d'action."),
+    ("YjwTugNGLaQ", 385, "La langue est à ceux qui la parlent."),
+    ("YjwTugNGLaQ", 318, "La vérité, c'est que la langue française n'appartient plus à la France et aux Français depuis fort longtemps."),
+    ("YjwTugNGLaQ", 1236, "Les vainqueurs par les armes ne sont pas vainqueurs longtemps, et ne le sont jamais définitivement."),
+    ("avBMMTBAYwQ", 245, "Personne n'a le droit d'envahir son voisin pour faire régler les problèmes."),
+    ("avBMMTBAYwQ", 520, "Un devoir de résistance acharnée s'impose à nous tous, dans toutes les circonstances."),
+    ("fqcZOo4JJhA", 126, "Il ne faut jamais dire une liste si vous ne l'avez pas écrite sur votre table, parce qu'au dernier moment, vous oubliez le nom de votre mère."),
+    ("fqcZOo4JJhA", 484, "Le peuple français ne sera jamais un peuple raciste."),
+    ("g_n9ZbaceEA", 4237, "Leur erreur, c'est toujours la même : c'est de prendre les gens pour des imbéciles."),
+    ("p4T6m8yj0bw", 2699, "La France est un grand peuple mêlé de toutes sortes, et nous sommes heureux comme ça."),
+    ("p4T6m8yj0bw", 4058, "Cette constitution politique, elle tient en trois mots qu'on peut partager avec l'humanité : liberté, égalité, fraternité."),
+    ("tu_ztOwoojQ", 304, "Élevez votre regard et comprenez que la France n'est pas une puissance moyenne, parce que la moyenne de 196 nations du monde, ce n'est pas la 7e, c'est la 93e, mes amis."),
+    ("tu_ztOwoojQ", 1324, "Depuis quand y a-t-il des riches sans qu'il y ait des pauvres ?"),
+    ("tu_ztOwoojQ", 2224, "La seule chose qui est au-dessus de nos moyens, c'est nos capitalistes qui n'investissent pas 1 € en France et qui vivent aux dépens du peuple français."),
+    ("uSjGIGpJxE8", 87, "Le racisme, c'est un luxe pour les riches."),
+    ("uSjGIGpJxE8", 232, "C'est la ville des rois morts et du peuple vivant."),
+    ("vj0nzZttl80", 58, "Les problèmes et leurs solutions appartiennent au peuple qui, dans chaque pays, en est le seul maître."),
+    ("zGVTGnzGBMc", 1449, "Il faut toujours nous rappeler de ne jamais confondre les gouvernements et les peuples."),
+    ("zGVTGnzGBMc", 3290, "Un régime théocratique est toujours un danger pour le reste de l'humanité."),
+    ("Yc46p2zQZxY", 828, "Qu'on ne s'y trompe pas, puissants de la terre : la résignation n'a toujours pas domestiqué notre peuple."),
+    ("Yc46p2zQZxY", 169, "La France vit désormais tout entière dans une même civilisation urbaine."),
+    ("fl10wIW1Mi8", 3924, "La France est son peuple, et son peuple ne veut pas coloniser la Kanaky."),
+    ("mAqSImdoNus", 2584, "Je viens vous parler de paix, mais je ne me présente pas devant vous avec des états d'âme : avec des états de service."),
+    ("mAqSImdoNus", 2912, "La guerre ne résout rien, jamais."),
+    ("MJSjtM8p4R0", 5085, "Si la France est gouvernée par les insoumis, l'histoire du monde change."),
+    ("WubxEpIF04Q", 4452, "Nous sommes toujours, le premier jour et le dernier, du côté de ceux qui résistent à l'oppression."),
+    ("oiTzU8-XyLE", 4001, "Le peuple français sait qu'il est le peuple de la liberté aux yeux du monde, même quand nous n'en sommes pas dignes."),
+    ("9rvQhMbLY-o", 1782, "Si la France le fait, alors le monde change, parce que nous sommes un grand peuple."),
 ]
 
 
@@ -78,12 +138,20 @@ def main():
     for vid, t, texte in CHOIX:
         if vid not in meta:
             d = json.loads((TRANSCRIPTS / f"{vid}.json").read_text(encoding="utf-8"))
-            meta[vid] = {"titre": d["titre"], "date": d["date"]}
+            meta[vid] = {"titre": d["titre"], "date": d["date"], "phrases": list(phrases(d))}
         c = min(cands.get(vid, []), key=lambda c: abs(c["debut"] - t), default=None)
         if c is None or abs(c["debut"] - t) > 3:
             raise SystemExit(f"Phrase introuvable : {vid} @ {t}")
         d = meta[vid]["date"]
+        ph = meta[vid]["phrases"]
+        k = min(range(len(ph)), key=lambda j: abs(ph[j][0] - c["debut"]))
+        nettoie = lambda t: re.sub(r"\s*\[[^\]]*\]\s*", " ", t).strip()
+        themes = [n for n, rx in THEMES.items() if re.search(rx, texte, re.I)] or ["Divers"]
         sortie.append({
+            "id": f"{vid}-{int(c['debut'])}",
+            "themes": themes,
+            "avant": nettoie(ph[k - 1][2]) if k > 0 else "",
+            "apres": nettoie(ph[k + 1][2]) if k + 1 < len(ph) else "",
             "texte": texte,
             "brut": c["texte"],
             "video": vid,

@@ -5,7 +5,21 @@ const STICKERS = ["LE PEUPLE 🔥", "C'EST NON", "✊", "PAF !", "INSOUMIS", "BR
 const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 
 let C = [];
+let CAL = {};
 let courant = -1;
+let theme = "Toutes";
+let favoris = new Set();
+try { favoris = new Set(JSON.parse(localStorage.getItem("favoris") || "[]")); } catch (e) {}
+const sauverFavoris = () => { try { localStorage.setItem("favoris", JSON.stringify([...favoris])); } catch (e) {} };
+const jourParis = (d = new Date()) => new Intl.DateTimeFormat("fr-CA", { timeZone: "Europe/Paris" }).format(d);
+const parId = (id) => C.findIndex((c) => c.id === id);
+function trouve(n) {
+  if (!n) return -1;
+  const i = parId(decodeURIComponent(n));
+  if (i > -1) return i;
+  const k = parseInt(n, 10);
+  return String(k) === n && k >= 1 && k <= C.length ? k - 1 : -1;
+}
 let modeMeme = localStorage.getItem("meme") === "1";
 
 const dateFr = (iso) => { const [a, m, j] = iso.split("-"); return `${+j} ${MOIS[m - 1]} ${a}`; };
@@ -14,7 +28,9 @@ const echappe = (t) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;",
 const ytLien = (c) => `https://www.youtube.com/watch?v=${c.video}&t=${c.debut}s`;
 
 function indexDuJour() {
-  const jour = new Intl.DateTimeFormat("fr-CA", { timeZone: "Europe/Paris" }).format(new Date());
+  const jour = jourParis();
+  const i = parId(CAL[jour]);
+  if (i > -1) return i;
   let h = 2166136261;
   for (const ch of jour) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
   return (h >>> 0) % C.length;
@@ -40,6 +56,9 @@ function afficher(i, etiquette) {
   $("#video").hidden = true;
   $("#video").innerHTML = "";
   $("#voir").textContent = "▶ Voir l'extrait";
+  $("#contexte").hidden = true;
+  $("#ctxBtn").setAttribute("aria-expanded", "false");
+  majFavori();
   document.title = `« ${c.texte.slice(0, 60)}${c.texte.length > 60 ? "…" : ""} » — Tribun du jour`;
   if (modeMeme) { dessinerMeme(c); feuDArtifice(); }
 }
@@ -173,34 +192,77 @@ function basculerMeme(v = !modeMeme) {
   if (v && courant > -1) { dessinerMeme(C[courant]); feuDArtifice(); }
 }
 
+/* ---------- Contexte et favoris ---------- */
+function contexte() {
+  const box = $("#contexte"), c = C[courant];
+  if (!box.hidden) { box.hidden = true; $("#ctxBtn").setAttribute("aria-expanded", "false"); return; }
+  box.innerHTML = (c.avant ? `<p>… ${echappe(c.avant)}</p>` : "") + `<mark>${echappe(c.brut || c.texte)}</mark>` +
+    (c.apres ? `<p>${echappe(c.apres)} …</p>` : "") +
+    `<small>Ce qui est dit juste avant et juste après, tel que dans les sous-titres automatiques. L'extrait vidéo fait foi.</small>`;
+  box.hidden = false;
+  $("#ctxBtn").setAttribute("aria-expanded", "true");
+}
+function majFavori() {
+  const on = favoris.has(C[courant].id);
+  $("#fav").setAttribute("aria-pressed", on);
+  $("#fav").textContent = on ? "♥ Favori" : "♡ Favori";
+}
+function basculerFavori() {
+  const id = C[courant].id;
+  if (favoris.has(id)) favoris.delete(id); else { favoris.add(id); toast("Ajoutée à tes favoris ♥"); }
+  sauverFavoris(); majFavori();
+}
+
+/* ---------- Historique ---------- */
+function historique() {
+  const auj = jourParis();
+  const jours = Object.keys(CAL).filter((j) => j <= auj).sort().reverse();
+  const longue = (j) => new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(j + "T12:00:00Z"));
+  const demain = Object.keys(CAL).some((j) => j > auj)
+    ? `<li class="demain"><time>Demain</time><div class="surprise">Surprise… reviens demain ✊</div></li>` : "";
+  $("#histo").innerHTML = demain + jours.map((j) => {
+    const i = parId(CAL[j]); if (i < 0) return "";
+    const c = C[i];
+    return `<li><time datetime="${j}">${j === auj ? "Aujourd'hui · " : ""}${longue(j)}</time><a href="#/c/${encodeURIComponent(c.id)}"><p>« ${echappe(c.texte)} »</p><small>${echappe(c.titre)} · ${dateFr(c.date)}</small></a></li>`;
+  }).join("");
+}
+
 /* ---------- Liste ---------- */
 function grille() {
   const q = $("#filtre").value.trim().toLowerCase();
   const sans = (t) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
   const qs = sans(q);
-  const liste = C.map((c, i) => [c, i]).filter(([c]) => !qs || sans(c.texte + " " + c.titre).includes(qs));
+  const liste = C.map((c, i) => [c, i])
+    .filter(([c]) => theme === "Toutes" || (theme === "♥ Favoris" ? favoris.has(c.id) : (c.themes || []).includes(theme)))
+    .filter(([c]) => !qs || sans(c.texte + " " + c.titre).includes(qs));
+  const noms = ["Toutes", "♥ Favoris", ...new Set(C.flatMap((c) => c.themes || []))];
+  $("#themes").innerHTML = noms.map((n) => `<button data-t="${echappe(n)}" aria-pressed="${n === theme}">${echappe(n)}</button>`).join("");
   $("#compte").textContent = `${liste.length} citation${liste.length > 1 ? "s" : ""}`;
   $("#grille").innerHTML = liste.map(([c, i]) => {
     let t = echappe(c.texte);
     if (q) t = t.replace(new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), (m) => `<mark>${m}</mark>`);
-    return `<a class="mini" href="#/c/${i + 1}"><p>« ${t} »</p><small>${echappe(c.titre)} · ${dateFr(c.date)}</small></a>`;
-  }).join("");
+    return `<a class="mini" href="#/c/${encodeURIComponent(c.id)}"><p>${favoris.has(c.id) ? '<span class="coeur">♥</span>' : ""}« ${t} »</p><small>${echappe(c.titre)} · ${dateFr(c.date)}</small></a>`;
+  }).join("") || `<p class="intro">${theme === "♥ Favoris" ? "Pas encore de favori : clique sur ♡ sous une citation." : "Aucune citation ne correspond."}</p>`;
 }
 
 /* ---------- Navigation ---------- */
 function route() {
   const [, vue = "jour", n] = location.hash.split("/");
   document.querySelectorAll(".onglets a").forEach((a) => a.classList.toggle("actif", a.dataset.vue === (vue === "c" ? "" : vue)));
-  const toutes = vue === "toutes";
+  const toutes = vue === "toutes", histo = vue === "historique";
   $("#vueToutes").hidden = !toutes;
-  $("#vueCitation").hidden = toutes;
+  $("#vueHisto").hidden = !histo;
+  $("#vueCitation").hidden = toutes || histo;
   if (toutes) { grille(); return; }
-  const num = parseInt(n, 10);
+  if (histo) { historique(); return; }
+  const i = trouve(n);
+  const jourDe = (k) => Object.keys(CAL).filter((j) => CAL[j] === C[k].id && j <= jourParis()).sort().pop();
   if (vue === "hasard") {
-    if (!(num >= 1 && num <= C.length)) { history.replaceState(null, "", `#/hasard/${auHasard() + 1}`); return route(); }
-    afficher(num - 1, `Au hasard · <b>n°${num}</b>`);
-  } else if (vue === "c" && num >= 1 && num <= C.length) {
-    afficher(num - 1, `Citation <b>n°${num}</b>`);
+    if (i < 0) { history.replaceState(null, "", `#/hasard/${encodeURIComponent(C[auHasard()].id)}`); return route(); }
+    afficher(i, `Au hasard · <b>n°${i + 1}</b>`);
+  } else if (vue === "c" && i > -1) {
+    const j = jourDe(i);
+    afficher(i, j ? `Citation du <b>${dateFr(j)}</b>` : `Citation <b>n°${i + 1}</b>`);
   } else {
     const jour = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", weekday: "long", day: "numeric", month: "long" }).format(new Date());
     afficher(indexDuJour(), `Citation du jour · <b>${jour}</b>`);
@@ -214,25 +276,31 @@ function toast(t) {
   clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("vu"), 2000);
 }
 async function partager() {
-  const url = `${location.origin}${location.pathname}#/c/${courant + 1}`;
+  const url = `${location.origin}/c/${encodeURIComponent(C[courant].id)}`;
   const texte = `« ${C[courant].texte} » — Jean-Luc Mélenchon`;
   if (navigator.share) { try { await navigator.share({ title: "Tribun du jour", text: texte, url }); return; } catch (e) { if (e.name === "AbortError") return; } }
   try { await navigator.clipboard.writeText(`${texte}\n${url}`); toast("Lien copié ✊"); } catch { prompt("Copie ce lien :", url); }
 }
 
 async function demarrer() {
-  C = await (await fetch("citations.json")).json();
+  [C, CAL] = await Promise.all([
+    fetch("citations.json").then((r) => r.json()),
+    fetch("calendrier.json").then((r) => r.ok ? r.json() : {}).catch(() => ({})),
+  ]);
   const discours = new Set(C.map((c) => c.video)).size;
   $("#stats").textContent = `${C.length} citations tirées de ${discours} discours`;
   $("#voir").onclick = voirExtrait;
-  $("#autre").onclick = () => { location.hash = `#/hasard/${auHasard() + 1}`; };
+  $("#autre").onclick = () => { location.hash = `#/hasard/${encodeURIComponent(C[auHasard()].id)}`; };
   $("#partager").onclick = partager;
   $("#telecharger").onclick = telecharger;
+  $("#fav").onclick = basculerFavori;
+  $("#ctxBtn").onclick = contexte;
+  $("#themes").onclick = (e) => { const b = e.target.closest("button[data-t]"); if (!b) return; theme = b.dataset.t; grille(); };
   $("#memeBtn").onclick = () => basculerMeme();
   $("#filtre").oninput = grille;
   document.addEventListener("keydown", (e) => {
     if (e.target.matches("input, textarea") || e.ctrlKey || e.metaKey || e.altKey) return;
-    if (e.code === "Space") { e.preventDefault(); location.hash = `#/hasard/${auHasard() + 1}`; }
+    if (e.code === "Space") { e.preventDefault(); location.hash = `#/hasard/${encodeURIComponent(C[auHasard()].id)}`; }
     else if (e.key === "m" || e.key === "M") basculerMeme();
     else if ((e.key === "v" || e.key === "V") && !$("#vueCitation").hidden) voirExtrait();
   });

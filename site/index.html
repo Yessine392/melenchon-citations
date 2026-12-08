@@ -6,6 +6,8 @@
 <title>Tribun du jour — une citation de Mélenchon par jour</title>
 <meta name="description" content="Chaque jour une citation de Jean-Luc Mélenchon tirée de ses discours, avec l'extrait vidéo. Citation au hasard, mode mème. Site de fans, non officiel.">
 <meta property="og:title" content="Tribun du jour">
+<meta property="og:image" content="https://tribun-du-jour.vercel.app/og/accueil.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="Une citation de Mélenchon par jour, tirée de ses discours, avec l'extrait vidéo.">
 <meta name="theme-color" content="#0b0710">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✊</text></svg>">
@@ -24,6 +26,7 @@
     <a href="#/jour" data-vue="jour">Aujourd'hui</a>
     <a href="#/hasard" data-vue="hasard">Au hasard</a>
     <a href="#/toutes" data-vue="toutes">Toutes</a>
+    <a href="#/historique" data-vue="historique">Historique</a>
   </nav>
   <button class="meme-btn" id="memeBtn" aria-pressed="false" title="Mode mème (M)">
     <span class="pastille"></span> Mode mème
@@ -48,9 +51,12 @@
       <button class="btn principal" id="voir">▶ Voir l'extrait</button>
       <button class="btn" id="autre">🎲 Une autre</button>
       <button class="btn" id="partager">↗ Partager</button>
+      <button class="btn" id="fav" aria-pressed="false">♡ Favori</button>
+      <button class="btn" id="ctxBtn" aria-expanded="false">📜 Contexte</button>
       <button class="btn mode-meme-seul" id="telecharger">⬇ Télécharger le mème</button>
     </div>
 
+    <div class="contexte" id="contexte" hidden></div>
     <div class="video" id="video" hidden></div>
     <p class="astuce">Raccourcis : <kbd>Espace</kbd> au hasard · <kbd>M</kbd> mode mème · <kbd>V</kbd> extrait</p>
   </section>
@@ -60,7 +66,14 @@
       <input id="filtre" type="search" placeholder="Chercher un mot : paix, peuple, riches…" autocomplete="off">
       <span id="compte"></span>
     </div>
+    <div class="themes" id="themes" role="group" aria-label="Filtrer par thème"></div>
     <div class="grille" id="grille"></div>
+  </section>
+
+  <section id="vueHisto" class="vue" hidden>
+    <h2 class="titre-vue">Historique</h2>
+    <p class="intro">Chaque jour, une citation. Elle reste ici pour toujours : tu peux retrouver celle de n'importe quel jour.</p>
+    <ol class="histo" id="histo"></ol>
   </section>
 </main>
 
