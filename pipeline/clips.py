@@ -13,6 +13,7 @@ import argparse
 import datetime as dt
 import json
 import pathlib
+import re
 import shutil
 import subprocess
 import time
@@ -85,7 +86,7 @@ def main():
     BRUTS.mkdir(parents=True, exist_ok=True)
     if a.recompresser:
         for f in sorted(CLIPS.glob("*.mp4")):
-            if ".temp." in f.name or ".tmp." in f.name:  # fichier en cours d'écriture
+            if not re.fullmatch(r"[\w-]+\.mp4", f.name):  # fichier intermédiaire en cours d'écriture
                 continue
             if hauteur(f) > 360:
                 avant = f.stat().st_size
