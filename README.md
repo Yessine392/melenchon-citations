@@ -44,3 +44,7 @@ pip install -r pipeline/requirements.txt
 python pipeline/inventaire.py            # -> data/catalogue.json (aucun téléchargement de média)
 python pipeline/sous_titres.py --premiers 10   # -> data/transcripts/<id>.json et .txt
 ```
+
+## Le site
+
+`site/index.html` est généré par `python pipeline/build_site.py` à partir de `data/citations_candidates.json`. Déploiement Vercel : importer le dépôt, aucun réglage nécessaire (`vercel.json` pointe sur `site/`).
