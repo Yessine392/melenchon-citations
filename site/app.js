@@ -53,9 +53,7 @@ function afficher(i, etiquette) {
   const src = $("#source");
   src.textContent = `${c.titre} · ${dateFr(c.date)} · à ${hms(c.debut)}`;
   src.href = ytLien(c);
-  $("#video").hidden = true;
-  $("#video").innerHTML = "";
-  $("#voir").textContent = "▶ Voir l'extrait";
+  Lecteur.preparer(c);
   $("#contexte").hidden = true;
   $("#ctxBtn").setAttribute("aria-expanded", "false");
   majFavori();
@@ -63,15 +61,7 @@ function afficher(i, etiquette) {
   if (modeMeme) { dessinerMeme(c); feuDArtifice(); }
 }
 
-function voirExtrait() {
-  const v = $("#video");
-  if (!v.hidden) { v.hidden = true; v.innerHTML = ""; $("#voir").textContent = "▶ Voir l'extrait"; return; }
-  const c = C[courant];
-  v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${c.video}?start=${c.debut}&end=${c.fin}&autoplay=1&rel=0&modestbranding=1" title="Extrait : ${echappe(c.titre)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-  v.hidden = false;
-  $("#voir").textContent = "✕ Fermer l'extrait";
-  v.scrollIntoView({ behavior: "smooth", block: "nearest" });
-}
+function voirExtrait() { Lecteur.basculerAffichage(); }
 
 /* ---------- Mode mème ---------- */
 const miniatures = {};
@@ -348,9 +338,11 @@ async function demarrer() {
     else if (e.key === "ArrowLeft" && surCitation) precedente();
     else if (e.key === "m" || e.key === "M") basculerMeme();
     else if ((e.key === "v" || e.key === "V") && !$("#vueCitation").hidden) voirExtrait();
+    else if ((e.key === "r" || e.key === "R") && surCitation) Lecteur.revoir();
   });
   window.addEventListener("hashchange", route);
   glisser();
+  Lecteur.brancher();
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("/sw.js").catch(() => {});
   basculerMeme(modeMeme);
   route();

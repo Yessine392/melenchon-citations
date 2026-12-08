@@ -16,6 +16,10 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Tribun">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✊</text></svg>">
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="dns-prefetch" href="https://www.youtube.com">
+<link rel="dns-prefetch" href="https://googlevideo.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
@@ -63,8 +67,20 @@
     </div>
 
     <div class="contexte" id="contexte" hidden></div>
-    <div class="video" id="video" hidden></div>
-    <p class="astuce">Raccourcis : <kbd>Espace</kbd> ou <kbd>→</kbd> au hasard · <kbd>←</kbd> précédente · <kbd>M</kbd> mode mème · <kbd>V</kbd> extrait</p>
+    <div class="video replie" id="video">
+      <div class="ecran"><div id="ytLecteur"></div></div>
+      <div class="ex-barre">
+        <button class="ex-btn" id="exPlay" aria-label="Lecture">▶</button>
+        <div class="ex-prog" id="exBarre" role="slider" tabindex="0" aria-label="Position dans l'extrait" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+        <span class="ex-temps" id="exTemps"></span>
+        <button class="ex-btn texte" id="exRevoir" title="Revoir depuis le début (R)">↺ Revoir</button>
+        <button class="ex-btn texte" id="exContinuer" title="Ne pas s'arrêter à la fin de l'extrait">Continuer ▸</button>
+        <a class="ex-btn texte" id="exMp4" hidden title="Télécharger le bout d'extrait en vidéo MP4">⬇ MP4</a>
+        <button class="ex-btn texte" id="exPartager" hidden title="Envoyer la vidéo de l'extrait (WhatsApp, Instagram…)">↗ Vidéo</button>
+        <a class="ex-btn texte" id="exYt" target="_blank" rel="noopener" title="Ouvrir sur YouTube">YouTube ↗</a>
+      </div>
+    </div>
+    <p class="astuce">Raccourcis : <kbd>Espace</kbd> ou <kbd>→</kbd> au hasard · <kbd>←</kbd> précédente · <kbd>M</kbd> mode mème · <kbd>V</kbd> extrait · <kbd>R</kbd> revoir l'extrait</p>
     <p class="astuce-mobile">Glisse la carte ← pour une autre citation, → pour revenir.</p>
   </section>
 
@@ -108,6 +124,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 <script src="app.js"></script>
+<script src="lecteur.js"></script>
 <script src="jeu.js"></script>
 </body>
 </html>

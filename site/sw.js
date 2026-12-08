@@ -1,8 +1,8 @@
 /* Service worker : le site s'ouvre même hors connexion (dernière version vue).
    Données (citations, calendrier) et pages : réseau d'abord, cache en secours.
    Reste du site (css, js, icônes) : cache d'abord, mis à jour en arrière-plan. */
-const CACHE = "tribun-v1";
-const COQUILLE = ["/", "/style.css", "/app.js", "/jeu.js", "/citations.json", "/calendrier.json", "/manifest.webmanifest", "/icones/icone-192.png"];
+const CACHE = "tribun-v2";
+const COQUILLE = ["/", "/style.css", "/app.js", "/jeu.js", "/lecteur.js", "/citations.json", "/calendrier.json", "/manifest.webmanifest", "/icones/icone-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(COQUILLE)).then(() => self.skipWaiting()));
@@ -12,7 +12,7 @@ self.addEventListener("activate", (e) => {
 });
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== "GET" || url.origin !== location.origin) return;
+  if (e.request.method !== "GET" || url.origin !== location.origin || url.pathname.startsWith("/clips/")) return;
   const reseauDabord = e.request.mode === "navigate" || url.pathname.endsWith(".json");
   if (reseauDabord) {
     e.respondWith(fetch(e.request).then((r) => {

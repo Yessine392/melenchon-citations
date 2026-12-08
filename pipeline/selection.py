@@ -222,6 +222,9 @@ def main():
             "titre": meta[vid]["titre"],
             "date": f"{d[:4]}-{d[4:6]}-{d[6:]}",
         })
+    for x in sortie:  # clip MP4 téléchargeable (pipeline/clips.py)
+        if (SORTIE.parent / "clips" / f"{x['id']}.mp4").exists():
+            x["clip"] = True
     SORTIE.parent.mkdir(parents=True, exist_ok=True)
     SORTIE.write_text(json.dumps(sortie, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(sortie)} citations, {len(meta)} discours -> {SORTIE}")

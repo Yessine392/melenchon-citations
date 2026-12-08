@@ -69,8 +69,28 @@ main { flex: 1; width: 100%; max-width: 980px; margin: 0 auto; padding: 8px clam
 .btn.principal:hover { background: #fff; }
 .mode-meme-seul { display: none; }
 
-.video { margin-top: 18px; aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; border: 1px solid var(--bord); background: #000; animation: entre .4s ease; }
-.video iframe { width: 100%; height: 100%; border: 0; display: block; }
+/* Lecteur d'extrait : toujours dans la page (pour précharger), replié tant qu'on ne l'ouvre pas */
+.video { margin-top: 18px; border-radius: 20px; overflow: hidden; border: 1px solid var(--bord); background: #000; animation: entre .4s ease; }
+/* replié : invisible mais dans la fenêtre, sinon le navigateur suspend le préchargement */
+.video.replie { position: fixed; right: 0; bottom: 0; width: 240px; margin: 0; border: 0; animation: none; opacity: 0; pointer-events: none; z-index: -1; }
+.video.replie .ex-barre { display: none; }
+.video .ecran { aspect-ratio: 16 / 9; position: relative; }
+.video .ecran iframe, .video #ytLecteur { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.video.termine .ecran::after { content: "↺ Revoir"; position: absolute; inset: 0; display: grid; place-items: center; background: rgba(11,7,16,.55); font: 800 22px var(--titre); color: var(--encre); pointer-events: none; }
+.ex-barre { display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: rgba(255,255,255,.06); flex-wrap: wrap; }
+.ex-btn { border: 1px solid var(--bord); background: rgba(255,255,255,.07); color: var(--encre); border-radius: 12px; min-width: 38px; height: 36px; padding: 0 10px; font: 800 14px var(--titre); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; transition: background .2s, transform .15s; }
+.ex-btn:hover { background: rgba(255,255,255,.16); }
+.ex-btn:active { transform: scale(.95); }
+#exRevoir { background: var(--encre); color: var(--noir); border-color: var(--encre); }
+.video.termine #exRevoir { animation: pouls 1s ease infinite alternate; }
+@keyframes pouls { to { box-shadow: 0 0 0 6px rgba(255,46,77,.45); } }
+.ex-prog { flex: 1 1 120px; height: 8px; border-radius: 99px; background: rgba(255,255,255,.14); cursor: pointer; position: relative; --p: 0; }
+.ex-prog span { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(90deg, var(--rouge), var(--rose)); transform-origin: left; transform: scaleX(var(--p)); transition: transform .2s linear; }
+.ex-prog:focus-visible { outline: 2px solid var(--rose); outline-offset: 4px; }
+.video.libre .ex-prog { opacity: .35; cursor: default; }
+.ex-temps { font-size: 13px; color: var(--pale); font-variant-numeric: tabular-nums; min-width: 64px; }
+body.meme .ex-btn { border: 2px solid #000; background: #ffe600; color: #000; border-radius: 8px; }
+@media (max-width: 560px) { .ex-prog { order: -1; flex-basis: 100%; } .ex-temps { margin-right: auto; } }
 @keyframes entre { from { opacity: 0; transform: translateY(10px); } }
 .astuce { margin-top: 22px; color: var(--pale); font-size: 13px; }
 kbd { padding: 2px 7px; border-radius: 6px; border: 1px solid var(--bord); background: var(--carte); font-family: inherit; font-size: 12px; }

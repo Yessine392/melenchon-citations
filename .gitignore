@@ -9,3 +9,4 @@ data/subs_bruts/
 .venv/
 .vercel/
 data/candidats.jsonl
+data/clips_bruts/
