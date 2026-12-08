@@ -49,7 +49,8 @@ main { flex: 1; width: 100%; max-width: 980px; margin: 0 auto; padding: 8px clam
 .etiquette { margin: 18px 0 14px; font-weight: 800; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--rose); }
 .etiquette b { color: var(--encre); }
 .carte { position: relative; padding: clamp(28px, 6vw, 64px); border-radius: var(--rayon); background: var(--carte); border: 1px solid var(--bord); backdrop-filter: blur(18px); box-shadow: 0 30px 80px -30px rgba(0,0,0,.7); overflow: hidden; }
-.guillemet { position: absolute; top: -40px; left: 18px; font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 260px; line-height: 1; color: var(--rouge); opacity: .9; pointer-events: none; }
+.guillemet + .texte { padding-top: clamp(26px, 5vw, 40px); }
+.guillemet { position: absolute; top: -0.16em; left: 14px; font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: clamp(150px, 28vw, 260px); line-height: 1; color: var(--rouge); opacity: .9; pointer-events: none; }
 .texte { position: relative; margin: 0; font-size: clamp(26px, 4.6vw, 52px); line-height: 1.12; font-weight: 800; letter-spacing: -.02em; text-wrap: balance; }
 .texte .m { display: inline-block; opacity: 0; transform: translateY(.4em) rotate(2deg); filter: blur(6px); animation: mot .55s cubic-bezier(.2,.8,.2,1) forwards; }
 @keyframes mot { to { opacity: 1; transform: none; filter: none; } }
