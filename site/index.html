@@ -109,8 +109,9 @@
     <div class="jeu-choix" id="jeuChoix"></div>
     <div class="actions" id="jeuSuite" hidden>
       <button class="btn principal" id="jeuSuivant">Suivante →</button>
-      <a class="btn" id="jeuVoir">▶ Voir l'extrait</a>
+      <button class="btn" id="jeuVoir" type="button">▶ Voir l'extrait</button>
     </div>
+    <div class="video jeu-video" id="jeuVideo" hidden><div class="ecran" id="jeuEcran"></div></div>
     <div class="jeu-fin" id="jeuFin" hidden></div>
     <p class="astuce">Raccourcis : <kbd>1</kbd> à <kbd>4</kbd> pour répondre · <kbd>Entrée</kbd> question suivante</p>
   </section>
@@ -126,6 +127,6 @@
 <!-- lecteur.js avant app.js : app.js s'en sert dès le démarrage -->
 <script src="lecteur.js?v=5"></script>
 <script src="app.js?v=5"></script>
-<script src="jeu.js?v=5"></script>
+<script src="jeu.js?v=6"></script>
 </body>
 </html>

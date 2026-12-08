@@ -69,6 +69,7 @@ const Jeu = (() => {
     $("#jeuCarte").hidden = false;
     $("#jeuSuite").hidden = true;
     $("#jeuSource").hidden = true;
+    fermerExtrait();
     $("#jeuTexte").innerHTML = texteAvecTrou(q);
     $("#jeuChoix").hidden = false;
     $("#jeuChoix").innerHTML = q.choix.map((m, i) => `<button data-n="${i + 1}" data-m="${echappe(m)}">${echappe(m)}</button>`).join("");
@@ -94,12 +95,25 @@ const Jeu = (() => {
     const c = q.c;
     $("#jeuSource").innerHTML = `<span class="qui">Jean-Luc Mélenchon</span><a href="#/c/${encodeURIComponent(c.id)}">${echappe(c.titre)} · ${dateFr(c.date)}</a>`;
     $("#jeuSource").hidden = false;
-    $("#jeuVoir").href = `https://www.youtube.com/watch?v=${c.video}&t=${c.debut}s`;
-    $("#jeuVoir").target = "_blank"; $("#jeuVoir").rel = "noopener";
     $("#jeuSuivant").textContent = partie.n + 1 < partie.qs.length ? "Suivante →" : "Voir mon score →";
     $("#jeuSuite").hidden = false;
     score();
     $("#jeuSuivant").focus({ preventScroll: true });
+  }
+
+  /* Extrait vidéo lu dans la page (iframe YouTube calée sur la citation) ; un nouveau clic le relance du début */
+  function voirExtrait() {
+    const c = partie.qs[partie.n].c;
+    const ouvert = !$("#jeuVideo").hidden;
+    $("#jeuEcran").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(c.video)}?start=${c.debut}&end=${c.fin + 1}&autoplay=1&playsinline=1&rel=0&modestbranding=1" title="Extrait : ${echappe(c.titre)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    $("#jeuVideo").hidden = false;
+    $("#jeuVoir").textContent = "↺ Revoir l'extrait";
+    if (!ouvert) $("#jeuVideo").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+  function fermerExtrait() {
+    $("#jeuEcran").innerHTML = "";
+    $("#jeuVideo").hidden = true;
+    $("#jeuVoir").textContent = "▶ Voir l'extrait";
   }
 
   function suivant() {
@@ -115,6 +129,7 @@ const Jeu = (() => {
     localStorage.setItem("jeuRecord", record);
     const verdict = s === n ? "Tribun suprême. Le peuple t'acclame ! ✊" : s >= 8 ? "Excellent, camarade !" : s >= 5 ? "Pas mal ! Encore un meeting et c'est bon." : s >= 3 ? "Il va falloir réécouter quelques discours…" : "Aïe. Direction la section « Toutes » !";
     $("#jeuCarte").hidden = true; $("#jeuChoix").hidden = true; $("#jeuSuite").hidden = true;
+    fermerExtrait();
     $("#jeuFin").innerHTML = `<div class="note">${s}/${n}</div><p class="verdict">${verdict}</p>` +
       `<div class="actions"><button class="btn principal" id="jeuRejouer">↻ Rejouer</button><button class="btn" id="jeuPartager">↗ Partager mon score</button></div>`;
     $("#jeuFin").hidden = false;
@@ -132,6 +147,7 @@ const Jeu = (() => {
   function brancher() {
     $("#jeuChoix").onclick = (e) => { const b = e.target.closest("button[data-m]"); if (b) repondre(b.dataset.m); };
     $("#jeuSuivant").onclick = suivant;
+    $("#jeuVoir").onclick = voirExtrait;
     document.addEventListener("keydown", (e) => {
       if ($("#vueJeu").hidden || e.ctrlKey || e.metaKey || e.altKey) return;
       if (/^[1-4]$/.test(e.key) && partie && !partie.repondu && !$("#jeuChoix").hidden) {
