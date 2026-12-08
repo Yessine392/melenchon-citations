@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <div class="fond" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -68,7 +68,7 @@
 
     <div class="contexte" id="contexte" hidden></div>
     <div class="video replie" id="video">
-      <div class="ecran"><div id="ytLecteur"></div></div>
+      <div class="ecran"><div id="ytLecteur"></div><button class="ecran-revoir" id="exRevoirEcran" type="button" aria-label="Revoir l'extrait depuis le début">↺ Revoir</button></div>
       <div class="ex-barre">
         <button class="ex-btn" id="exPlay" aria-label="Lecture">▶</button>
         <div class="ex-prog" id="exBarre" role="slider" tabindex="0" aria-label="Position dans l'extrait" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
@@ -124,7 +124,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 <script src="app.js?v=3"></script>
-<script src="lecteur.js?v=3"></script>
+<script src="lecteur.js?v=4"></script>
 <script src="jeu.js?v=3"></script>
 </body>
 </html>

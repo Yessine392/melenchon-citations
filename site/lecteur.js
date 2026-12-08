@@ -16,6 +16,7 @@ const Lecteur = (() => {
   let libre = false;       // « Continuer la vidéo » : ne plus s'arrêter à la fin de l'extrait
   let chauffe = false;     // préchargement en cours (lecture muette)
   let minuteur = null;
+  let garde = 0;           // après un saut, getCurrentTime() peut encore renvoyer l'ancienne position
   const econome = () => navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ""));
 
   function chargerApi() {
@@ -70,11 +71,18 @@ const Lecteur = (() => {
       // assez de tampon pour démarrer sans attendre : pause, retour au début de l'extrait
       chauffe = false;
       yt.pauseVideo();
-      yt.seekTo(c.debut, true);
+      sauter(c.debut);
       yt.unMute();
       if (ouvert) yt.playVideo();
     }
     if (chauffe) return;
+    if (e.data === ETAT.LECTURE && c && !libre) {
+      // lecture lancée depuis le lecteur YouTube lui-même (clic dans la vidéo) hors de l'extrait : on revient au début
+      const t = yt.getCurrentTime();
+      if (Date.now() > garde && (t >= c.fin || t < c.debut - 1)) sauter(c.debut);
+      $("#video").classList.remove("termine");
+    }
+    if (e.data === ETAT.FIN && !libre) { progression(1); $("#video").classList.add("termine"); }
     const joue = e.data === ETAT.LECTURE || e.data === ETAT.TAMPON;
     $("#exPlay").textContent = joue ? "❚❚" : "▶";
     $("#exPlay").setAttribute("aria-label", joue ? "Pause" : "Lecture");
@@ -86,6 +94,7 @@ const Lecteur = (() => {
     if (minuteur) return;
     minuteur = setInterval(() => {
       if (!yt || !c) return;
+      if (Date.now() < garde) return;
       const t = yt.getCurrentTime();
       if (!libre && t >= c.fin + 0.6) {
         yt.pauseVideo();
@@ -108,12 +117,14 @@ const Lecteur = (() => {
   }
 
   /* ---------- Commandes ---------- */
+  function sauter(t) { garde = Date.now() + 1200; yt.seekTo(t, true); }
   function jouer() {
     $("#video").classList.remove("termine");
     if (!pret) return;
-    if (chauffe) { chauffe = false; yt.unMute(); }
+    chauffe = false;
+    yt.unMute();
     const t = yt.getCurrentTime();
-    if (!libre && (t < c.debut - 1 || t >= c.fin)) yt.seekTo(c.debut, true);
+    if (!libre && (t < c.debut - 1 || t >= c.fin)) sauter(c.debut);
     yt.playVideo();
   }
   function revoir() {
@@ -121,8 +132,10 @@ const Lecteur = (() => {
     $("#video").classList.remove("termine");
     if (!pret) return;
     chauffe = false;
+    libre = false;
+    majBoutons();
     yt.unMute();
-    yt.seekTo(c.debut, true);
+    sauter(c.debut);
     yt.playVideo();
     progression(0);
   }
@@ -141,8 +154,10 @@ const Lecteur = (() => {
     if (!pret || !c || libre) return;
     const r = $("#exBarre").getBoundingClientRect();
     const p = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
-    yt.seekTo(c.debut + p * (c.fin - c.debut), true);
-    jouer();
+    $("#video").classList.remove("termine");
+    sauter(c.debut + p * (c.fin - c.debut));
+    yt.unMute();
+    yt.playVideo();
     progression(p);
   }
 
@@ -204,6 +219,7 @@ ${location.origin}/c/${cit.id}` });
 
   function brancher() {
     $("#exRevoir").onclick = revoir;
+    $("#exRevoirEcran").onclick = revoir;
     $("#exPlay").onclick = basculer;
     $("#exContinuer").onclick = continuer;
     $("#exPartager").onclick = partagerVideo;
@@ -211,7 +227,7 @@ ${location.origin}/c/${cit.id}` });
     $("#exBarre").onkeydown = (e) => {
       if (!pret || !c) return;
       const pas = e.key === "ArrowRight" ? 2 : e.key === "ArrowLeft" ? -2 : 0;
-      if (pas) { e.preventDefault(); e.stopPropagation(); yt.seekTo(Math.max(c.debut, Math.min(c.fin, yt.getCurrentTime() + pas)), true); }
+      if (pas) { e.preventDefault(); e.stopPropagation(); garde = Date.now() + 1200; yt.seekTo(Math.max(c.debut, Math.min(c.fin, yt.getCurrentTime() + pas)), true); }
     };
     // Préchargement : dès que le navigateur est au repos, ou au premier survol du bouton
     const precharger = () => creer().then(() => { if (c && !ouvert) preparer(c); }).catch(() => {});

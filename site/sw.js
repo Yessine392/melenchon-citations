@@ -1,8 +1,8 @@
 /* Service worker : le site s'ouvre même hors connexion (dernière version vue).
    Données (citations, calendrier) et pages : réseau d'abord, cache en secours.
    Reste du site (css, js, icônes) : cache d'abord, mis à jour en arrière-plan. */
-const CACHE = "tribun-v2";
-const COQUILLE = ["/", "/style.css?v=3", "/app.js?v=3", "/jeu.js?v=3", "/lecteur.js?v=3", "/citations.json", "/calendrier.json", "/manifest.webmanifest", "/icones/icone-192.png"];
+const CACHE = "tribun-v3";
+const COQUILLE = ["/", "/style.css?v=4", "/app.js?v=3", "/jeu.js?v=3", "/lecteur.js?v=4", "/citations.json", "/calendrier.json", "/manifest.webmanifest", "/icones/icone-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(COQUILLE)).then(() => self.skipWaiting()));

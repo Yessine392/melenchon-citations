@@ -76,7 +76,9 @@ main { flex: 1; width: 100%; max-width: 980px; margin: 0 auto; padding: 8px clam
 .video.replie .ex-barre { display: none; }
 .video .ecran { aspect-ratio: 16 / 9; position: relative; }
 .video .ecran iframe, .video #ytLecteur { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
-.video.termine .ecran::after { content: "↺ Revoir"; position: absolute; inset: 0; display: grid; place-items: center; background: rgba(11,7,16,.55); font: 800 22px var(--titre); color: var(--encre); pointer-events: none; }
+.ecran-revoir { display: none; position: absolute; inset: 0; z-index: 2; width: 100%; border: 0; place-items: center; background: rgba(11,7,16,.6); font: 800 24px var(--titre); color: var(--encre); cursor: pointer; }
+.ecran-revoir:hover { background: rgba(11,7,16,.45); }
+.video.termine .ecran-revoir { display: grid; }
 .ex-barre { display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: rgba(255,255,255,.06); flex-wrap: wrap; }
 .ex-btn { border: 1px solid var(--bord); background: rgba(255,255,255,.07); color: var(--encre); border-radius: 12px; min-width: 38px; height: 36px; padding: 0 10px; font: 800 14px var(--titre); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; transition: background .2s, transform .15s; }
 .ex-btn:hover { background: rgba(255,255,255,.16); }
