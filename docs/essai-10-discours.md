@@ -35,17 +35,17 @@ Il faudra **classer chaque vidéo** (meeting, discours, conférence de presse, t
 
 | Citation | Discours | Extrait |
 |---|---|---|
-| La nation française sera unie si son peuple est uni. | Cursed be war! - Speech at Gentioux | [▶ 3:57](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=237&end=242) |
-| Gloire à la vie quand elle vient dans sa simplicité. | Cursed be war! - Speech at Gentioux | [▶ 4:52](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=292&end=297) |
-| L'économie de guerre conduit directement à la guerre. | Cursed be war! - Speech at Gentioux | [▶ 7:41](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=461&end=465) |
-| Seul le droit, le droit consenti, peut nous tirer d'affaire et nous tirer de la marche à la guerre. | Cursed be war! - Speech at Gentioux | [▶ 9:22](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=562&end=570) |
-| Aimer sa patrie, ce n'est pas détester les autres. | Cursed be war! - Speech at Gentioux | [▶ 11:13](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=673&end=678) |
-| Les Français ne s'imposent à personne. | Cursed be war! - Speech at Gentioux | [▶ 12:00](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=720&end=724) |
-| Le racisme n'est pas un sentiment spontané dans le cœur d'un être humain. | Racism kills | [▶ 3:17](https://www.youtube.com/embed/SlX43tAq3jA?start=197&end=203) |
-| C'est l'acte le plus humain, le plus important, se reconnaître dans l'autre. | Racism kills | [▶ 3:57](https://www.youtube.com/embed/SlX43tAq3jA?start=237&end=245) |
-| Il a oublié l'humanité. Et quand il oublie l'humanité de l'autre, il oublie la sienne. | Racism kills | [▶ 7:03](https://www.youtube.com/embed/SlX43tAq3jA?start=423&end=430) |
-| Ici, c'est la République française. Nous sommes tous égaux en droit. | Racism kills | [▶ 4:32](https://www.youtube.com/embed/SlX43tAq3jA?start=272&end=278) |
-| Il y a eu des silences qui se sont terminés par des morts. | Racism kills | [▶ 10:13](https://www.youtube.com/embed/SlX43tAq3jA?start=613&end=619) |
-| Nous ne devons pas regarder ailleurs. Chacun doit être confronté à sa responsabilité. | Racism kills | [▶ 13:12](https://www.youtube.com/embed/SlX43tAq3jA?start=792&end=800) |
-| Il y a un retour du peuple français sur la scène de son histoire. | Against the racket, we must cap fuel prices at €1.70! | [▶ 24:02](https://www.youtube.com/embed/RdLZf_OxP60?start=1442&end=1447) |
-| Nous sommes un peuple remuant, rebelle et habitué | Against the racket, we must cap fuel prices at €1.70! | [▶ 23:43](https://www.youtube.com/embed/RdLZf_OxP60?start=1423&end=1428) |
+| La nation française sera unie si son peuple est uni. | Maudite soit la guerre ! - Discours à Gentioux | [▶ 3:57](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=237&end=242) |
+| Gloire à la vie quand elle vient dans sa simplicité. | Maudite soit la guerre ! - Discours à Gentioux | [▶ 4:52](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=292&end=297) |
+| L'économie de guerre conduit directement à la guerre. | Maudite soit la guerre ! - Discours à Gentioux | [▶ 7:41](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=461&end=465) |
+| Seul le droit, le droit consenti, peut nous tirer d'affaire et nous tirer de la marche à la guerre. | Maudite soit la guerre ! - Discours à Gentioux | [▶ 9:22](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=562&end=570) |
+| Aimer sa patrie, ce n'est pas détester les autres. | Maudite soit la guerre ! - Discours à Gentioux | [▶ 11:13](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=673&end=678) |
+| Les Français ne s'imposent à personne. | Maudite soit la guerre ! - Discours à Gentioux | [▶ 12:00](https://www.youtube.com/embed/ZdXVMq-_Cwk?start=720&end=724) |
+| Le racisme n'est pas un sentiment spontané dans le cœur d'un être humain. | Le racisme tue | [▶ 3:17](https://www.youtube.com/embed/SlX43tAq3jA?start=197&end=203) |
+| C'est l'acte le plus humain, le plus important, se reconnaître dans l'autre. | Le racisme tue | [▶ 3:57](https://www.youtube.com/embed/SlX43tAq3jA?start=237&end=245) |
+| Il a oublié l'humanité. Et quand il oublie l'humanité de l'autre, il oublie la sienne. | Le racisme tue | [▶ 7:03](https://www.youtube.com/embed/SlX43tAq3jA?start=423&end=430) |
+| Ici, c'est la République française. Nous sommes tous égaux en droit. | Le racisme tue | [▶ 4:32](https://www.youtube.com/embed/SlX43tAq3jA?start=272&end=278) |
+| Il y a eu des silences qui se sont terminés par des morts. | Le racisme tue | [▶ 10:13](https://www.youtube.com/embed/SlX43tAq3jA?start=613&end=619) |
+| Nous ne devons pas regarder ailleurs. Chacun doit être confronté à sa responsabilité. | Le racisme tue | [▶ 13:12](https://www.youtube.com/embed/SlX43tAq3jA?start=792&end=800) |
+| Il y a un retour du peuple français sur la scène de son histoire. | Face au racket, il faut bloquer les carburants à 1,70€ ! | [▶ 24:02](https://www.youtube.com/embed/RdLZf_OxP60?start=1442&end=1447) |
+| Nous sommes un peuple remuant, rebelle et habitué | Face au racket, il faut bloquer les carburants à 1,70€ ! | [▶ 23:43](https://www.youtube.com/embed/RdLZf_OxP60?start=1423&end=1428) |
