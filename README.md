@@ -47,4 +47,4 @@ python pipeline/sous_titres.py --premiers 10   # -> data/transcripts/<id>.json e
 
 ## Le site
 
-`site/index.html` est généré par `python pipeline/build_site.py` à partir de `data/citations_candidates.json`. Déploiement Vercel : importer le dépôt, aucun réglage nécessaire (`vercel.json` pointe sur `site/`).
+En ligne : https://tribun-du-jour.vercel.app. Code dans `site/` (index.html, app.js, style.css, citations.json). Les citations sont choisies avec `pipeline/selection.py`.

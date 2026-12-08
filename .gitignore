@@ -7,3 +7,5 @@ subs/
 __pycache__/
 data/subs_bruts/
 .venv/
+.vercel/
+data/candidats.jsonl
