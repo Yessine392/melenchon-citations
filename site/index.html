@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tribun du jour — une citation de Mélenchon par jour</title>
+<meta name="description" content="Chaque jour une citation de Jean-Luc Mélenchon tirée de ses discours, avec l'extrait vidéo. Citation au hasard, mode mème. Site de fans, non officiel.">
+<meta property="og:title" content="Tribun du jour">
+<meta property="og:description" content="Une citation de Mélenchon par jour, tirée de ses discours, avec l'extrait vidéo.">
+<meta name="theme-color" content="#0b0710">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✊</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="fond" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="haut">
+  <a class="logo" href="#/jour">Tribun<span>du jour</span></a>
+  <nav class="onglets" aria-label="Sections">
+    <a href="#/jour" data-vue="jour">Aujourd'hui</a>
+    <a href="#/hasard" data-vue="hasard">Au hasard</a>
+    <a href="#/toutes" data-vue="toutes">Toutes</a>
+  </nav>
+  <button class="meme-btn" id="memeBtn" aria-pressed="false" title="Mode mème (M)">
+    <span class="pastille"></span> Mode mème
+  </button>
+</header>
+
+<main>
+  <section id="vueCitation" class="vue">
+    <p class="etiquette" id="etiquette">Citation du jour</p>
+
+    <article class="carte" id="carte">
+      <span class="guillemet" aria-hidden="true">“</span>
+      <blockquote id="texte" class="texte"></blockquote>
+      <canvas id="meme" width="1080" height="1080" aria-label="Mème de la citation"></canvas>
+      <footer class="source">
+        <span class="qui">Jean-Luc Mélenchon</span>
+        <a id="source" target="_blank" rel="noopener"></a>
+      </footer>
+    </article>
+
+    <div class="actions">
+      <button class="btn principal" id="voir">▶ Voir l'extrait</button>
+      <button class="btn" id="autre">🎲 Une autre</button>
+      <button class="btn" id="partager">↗ Partager</button>
+      <button class="btn mode-meme-seul" id="telecharger">⬇ Télécharger le mème</button>
+    </div>
+
+    <div class="video" id="video" hidden></div>
+    <p class="astuce">Raccourcis : <kbd>Espace</kbd> au hasard · <kbd>M</kbd> mode mème · <kbd>V</kbd> extrait</p>
+  </section>
+
+  <section id="vueToutes" class="vue" hidden>
+    <div class="recherche">
+      <input id="filtre" type="search" placeholder="Chercher un mot : paix, peuple, riches…" autocomplete="off">
+      <span id="compte"></span>
+    </div>
+    <div class="grille" id="grille"></div>
+  </section>
+</main>
+
+<footer class="bas">
+  <p><strong>Site de fans, non officiel</strong>, sans lien avec Jean-Luc Mélenchon ni La France insoumise.
+  Les citations viennent des sous-titres automatiques YouTube des discours, légèrement nettoyés ; l'extrait vidéo fait foi.</p>
+  <p><span id="stats"></span> · <a href="https://github.com/Yessine392/melenchon-citations" target="_blank" rel="noopener">Code et données sur GitHub</a></p>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
