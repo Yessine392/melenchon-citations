@@ -13,7 +13,8 @@
   "debut": 2436,
   "fin": 2444,
   "titre": "Discours de Jean-Luc Mélenchon à la Fête de l'Humanité",
-  "date": "2026-09-12"
+  "date": "2026-09-12",
+  "clip": true
  },
  {
   "id": "80bBtk2lTiI-4403",
@@ -28,7 +29,8 @@
   "debut": 4401,
   "fin": 4413,
   "titre": "Discours de Jean-Luc Mélenchon à la Fête de l'Humanité",
-  "date": "2026-09-12"
+  "date": "2026-09-12",
+  "clip": true
  },
  {
   "id": "80bBtk2lTiI-4561",
@@ -44,7 +46,8 @@
   "debut": 4559,
   "fin": 4573,
   "titre": "Discours de Jean-Luc Mélenchon à la Fête de l'Humanité",
-  "date": "2026-09-12"
+  "date": "2026-09-12",
+  "clip": true
  },
  {
   "id": "80bBtk2lTiI-4476",
@@ -59,7 +62,8 @@
   "debut": 4474,
   "fin": 4488,
   "titre": "Discours de Jean-Luc Mélenchon à la Fête de l'Humanité",
-  "date": "2026-09-12"
+  "date": "2026-09-12",
+  "clip": true
  },
  {
   "id": "eoUZOlUtZeE-900",
@@ -76,7 +80,8 @@
   "debut": 898,
   "fin": 917,
   "titre": "Discours du 14 juillet à Paimpont - Jean-Luc Mélenchon",
-  "date": "2026-07-14"
+  "date": "2026-07-14",
+  "clip": true
  },
  {
   "id": "eoUZOlUtZeE-1243",
@@ -91,7 +96,8 @@
   "debut": 1241,
   "fin": 1263,
   "titre": "Discours du 14 juillet à Paimpont - Jean-Luc Mélenchon",
-  "date": "2026-07-14"
+  "date": "2026-07-14",
+  "clip": true
  },
  {
   "id": "eoUZOlUtZeE-1679",
@@ -106,7 +112,8 @@
   "debut": 1677,
   "fin": 1699,
   "titre": "Discours du 14 juillet à Paimpont - Jean-Luc Mélenchon",
-  "date": "2026-07-14"
+  "date": "2026-07-14",
+  "clip": true
  },
  {
   "id": "eoUZOlUtZeE-3019",
@@ -122,7 +129,8 @@
   "debut": 3017,
   "fin": 3025,
   "titre": "Discours du 14 juillet à Paimpont - Jean-Luc Mélenchon",
-  "date": "2026-07-14"
+  "date": "2026-07-14",
+  "clip": true
  },
  {
   "id": "eoUZOlUtZeE-4033",
@@ -139,7 +147,8 @@
   "debut": 4031,
   "fin": 4044,
   "titre": "Discours du 14 juillet à Paimpont - Jean-Luc Mélenchon",
-  "date": "2026-07-14"
+  "date": "2026-07-14",
+  "clip": true
  },
  {
   "id": "eoUZOlUtZeE-4371",
@@ -157,7 +166,8 @@
   "debut": 4369,
   "fin": 4386,
   "titre": "Discours du 14 juillet à Paimpont - Jean-Luc Mélenchon",
-  "date": "2026-07-14"
+  "date": "2026-07-14",
+  "clip": true
  },
  {
   "id": "eoUZOlUtZeE-4656",
@@ -172,7 +182,8 @@
   "debut": 4654,
   "fin": 4672,
   "titre": "Discours du 14 juillet à Paimpont - Jean-Luc Mélenchon",
-  "date": "2026-07-14"
+  "date": "2026-07-14",
+  "clip": true
  },
  {
   "id": "G_SLHQgnbGk-4409",
@@ -188,7 +199,8 @@
   "debut": 4407,
   "fin": 4423,
   "titre": "Meeting de Jean-Luc Mélenchon au Havre",
-  "date": "2026-12-05"
+  "date": "2026-12-05",
+  "clip": true
  },
  {
   "id": "G_SLHQgnbGk-4934",
@@ -204,7 +216,8 @@
   "debut": 4932,
   "fin": 4953,
   "titre": "Meeting de Jean-Luc Mélenchon au Havre",
-  "date": "2026-12-05"
+  "date": "2026-12-05",
+  "clip": true
  },
  {
   "id": "G_SLHQgnbGk-5727",
@@ -219,7 +232,8 @@
   "debut": 5725,
   "fin": 5736,
   "titre": "Meeting de Jean-Luc Mélenchon au Havre",
-  "date": "2026-12-05"
+  "date": "2026-12-05",
+  "clip": true
  },
  {
   "id": "G_SLHQgnbGk-6412",
@@ -234,7 +248,8 @@
   "debut": 6410,
   "fin": 6427,
   "titre": "Meeting de Jean-Luc Mélenchon au Havre",
-  "date": "2026-12-05"
+  "date": "2026-12-05",
+  "clip": true
  },
  {
   "id": "G_SLHQgnbGk-7265",
@@ -250,7 +265,8 @@
   "debut": 7263,
   "fin": 7285,
   "titre": "Meeting de Jean-Luc Mélenchon au Havre",
-  "date": "2026-12-05"
+  "date": "2026-12-05",
+  "clip": true
  },
  {
   "id": "mcI40Nu7k94-64",
@@ -266,7 +282,8 @@
   "debut": 62,
   "fin": 76,
   "titre": "Discours de Jean-Luc Mélenchon à la Braderie de Lille",
-  "date": "2026-09-05"
+  "date": "2026-09-05",
+  "clip": true
  },
  {
   "id": "mcI40Nu7k94-243",
@@ -283,7 +300,8 @@
   "debut": 241,
   "fin": 263,
   "titre": "Discours de Jean-Luc Mélenchon à la Braderie de Lille",
-  "date": "2026-09-05"
+  "date": "2026-09-05",
+  "clip": true
  },
  {
   "id": "mcI40Nu7k94-1060",
@@ -299,7 +317,8 @@
   "debut": 1058,
   "fin": 1079,
   "titre": "Discours de Jean-Luc Mélenchon à la Braderie de Lille",
-  "date": "2026-09-05"
+  "date": "2026-09-05",
+  "clip": true
  },
  {
   "id": "mcI40Nu7k94-1688",
@@ -314,7 +333,8 @@
   "debut": 1686,
   "fin": 1700,
   "titre": "Discours de Jean-Luc Mélenchon à la Braderie de Lille",
-  "date": "2026-09-05"
+  "date": "2026-09-05",
+  "clip": true
  },
  {
   "id": "N406os8VSkE-18",
@@ -329,7 +349,8 @@
   "debut": 16,
   "fin": 34,
   "titre": "Prise de parole de Jean-Luc Mélenchon à la manifestation intersyndicale",
-  "date": "2026-09-29"
+  "date": "2026-09-29",
+  "clip": true
  },
  {
   "id": "oixGs6UFZoA-4294",
@@ -348,7 +369,8 @@
   "debut": 4292,
   "fin": 4306,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
-  "date": "2026-09-02"
+  "date": "2026-09-02",
+  "clip": true
  },
  {
   "id": "PfNNlBhukBk-1059",
@@ -364,7 +386,8 @@
   "debut": 1057,
   "fin": 1073,
   "titre": "Prise de parole du 1er mai de Jean-Luc Mélenchon",
-  "date": "2026-05-01"
+  "date": "2026-05-01",
+  "clip": true
  },
  {
   "id": "pP8SV-O7kwo-1496",
@@ -379,7 +402,8 @@
   "debut": 1494,
   "fin": 1503,
   "titre": "La Nouvelle France à Marseille",
-  "date": "2026-05-07"
+  "date": "2026-05-07",
+  "clip": true
  },
  {
   "id": "pP8SV-O7kwo-1890",
@@ -394,7 +418,8 @@
   "debut": 1888,
   "fin": 1900,
   "titre": "La Nouvelle France à Marseille",
-  "date": "2026-05-07"
+  "date": "2026-05-07",
+  "clip": true
  },
  {
   "id": "sBvVfHxcJp4-2209",
@@ -409,7 +434,8 @@
   "debut": 2207,
   "fin": 2215,
   "titre": "Il faut abroger Parcoursup ! - Meeting de Jean-Luc Mélenchon à Clermont-Ferrand",
-  "date": "2026-10-11"
+  "date": "2026-10-11",
+  "clip": true
  },
  {
   "id": "sBvVfHxcJp4-2595",
@@ -425,7 +451,8 @@
   "debut": 2593,
   "fin": 2602,
   "titre": "Il faut abroger Parcoursup ! - Meeting de Jean-Luc Mélenchon à Clermont-Ferrand",
-  "date": "2026-10-11"
+  "date": "2026-10-11",
+  "clip": true
  },
  {
   "id": "sBvVfHxcJp4-3942",
@@ -441,7 +468,8 @@
   "debut": 3940,
   "fin": 3951,
   "titre": "Il faut abroger Parcoursup ! - Meeting de Jean-Luc Mélenchon à Clermont-Ferrand",
-  "date": "2026-10-11"
+  "date": "2026-10-11",
+  "clip": true
  },
  {
   "id": "sBvVfHxcJp4-4528",
@@ -458,7 +486,8 @@
   "debut": 4526,
   "fin": 4536,
   "titre": "Il faut abroger Parcoursup ! - Meeting de Jean-Luc Mélenchon à Clermont-Ferrand",
-  "date": "2026-10-11"
+  "date": "2026-10-11",
+  "clip": true
  },
  {
   "id": "sBvVfHxcJp4-5585",
@@ -474,7 +503,8 @@
   "debut": 5583,
   "fin": 5599,
   "titre": "Il faut abroger Parcoursup ! - Meeting de Jean-Luc Mélenchon à Clermont-Ferrand",
-  "date": "2026-10-11"
+  "date": "2026-10-11",
+  "clip": true
  },
  {
   "id": "SlX43tAq3jA-322",
@@ -490,7 +520,8 @@
   "debut": 320,
   "fin": 347,
   "titre": "Le racisme tue",
-  "date": "2026-10-26"
+  "date": "2026-10-26",
+  "clip": true
  },
  {
   "id": "UnqRe3RVYtY-443",
@@ -506,7 +537,8 @@
   "debut": 441,
   "fin": 449,
   "titre": "Dans la rue le 6 octobre avec les lycéens et étudiants !",
-  "date": "2026-10-01"
+  "date": "2026-10-01",
+  "clip": true
  },
  {
   "id": "UnqRe3RVYtY-789",
@@ -522,7 +554,8 @@
   "debut": 787,
   "fin": 807,
   "titre": "Dans la rue le 6 octobre avec les lycéens et étudiants !",
-  "date": "2026-10-01"
+  "date": "2026-10-01",
+  "clip": true
  },
  {
   "id": "UnqRe3RVYtY-2064",
@@ -541,7 +574,8 @@
   "debut": 2062,
   "fin": 2086,
   "titre": "Dans la rue le 6 octobre avec les lycéens et étudiants !",
-  "date": "2026-10-01"
+  "date": "2026-10-01",
+  "clip": true
  },
  {
   "id": "UnqRe3RVYtY-2253",
@@ -557,7 +591,8 @@
   "debut": 2251,
   "fin": 2266,
   "titre": "Dans la rue le 6 octobre avec les lycéens et étudiants !",
-  "date": "2026-10-01"
+  "date": "2026-10-01",
+  "clip": true
  },
  {
   "id": "UnqRe3RVYtY-3774",
@@ -574,7 +609,8 @@
   "debut": 3772,
   "fin": 3785,
   "titre": "Dans la rue le 6 octobre avec les lycéens et étudiants !",
-  "date": "2026-10-01"
+  "date": "2026-10-01",
+  "clip": true
  },
  {
   "id": "vPZdCClg92c-6659",
@@ -589,7 +625,8 @@
   "debut": 6657,
   "fin": 6680,
   "titre": "Grand meeting du Bourget - Notre programme de gouvernement",
-  "date": "2026-11-07"
+  "date": "2026-11-07",
+  "clip": true
  },
  {
   "id": "vPZdCClg92c-7995",
@@ -606,7 +643,8 @@
   "debut": 7993,
   "fin": 8011,
   "titre": "Grand meeting du Bourget - Notre programme de gouvernement",
-  "date": "2026-11-07"
+  "date": "2026-11-07",
+  "clip": true
  },
  {
   "id": "vPZdCClg92c-8507",
@@ -621,7 +659,8 @@
   "debut": 8505,
   "fin": 8520,
   "titre": "Grand meeting du Bourget - Notre programme de gouvernement",
-  "date": "2026-11-07"
+  "date": "2026-11-07",
+  "clip": true
  },
  {
   "id": "vPZdCClg92c-8865",
@@ -636,7 +675,8 @@
   "debut": 8863,
   "fin": 8874,
   "titre": "Grand meeting du Bourget - Notre programme de gouvernement",
-  "date": "2026-11-07"
+  "date": "2026-11-07",
+  "clip": true
  },
  {
   "id": "xZoKroZbxbA-2542",
@@ -653,7 +693,8 @@
   "debut": 2540,
   "fin": 2554,
   "titre": "Discours sur la paix - Jean-Luc Mélenchon à La Souterraine",
-  "date": "2026-11-11"
+  "date": "2026-11-11",
+  "clip": true
  },
  {
   "id": "xZoKroZbxbA-2935",
@@ -668,7 +709,8 @@
   "debut": 2933,
   "fin": 2942,
   "titre": "Discours sur la paix - Jean-Luc Mélenchon à La Souterraine",
-  "date": "2026-11-11"
+  "date": "2026-11-11",
+  "clip": true
  },
  {
   "id": "xZoKroZbxbA-4383",
@@ -684,7 +726,8 @@
   "debut": 4381,
   "fin": 4394,
   "titre": "Discours sur la paix - Jean-Luc Mélenchon à La Souterraine",
-  "date": "2026-11-11"
+  "date": "2026-11-11",
+  "clip": true
  },
  {
   "id": "xZoKroZbxbA-4735",
@@ -699,7 +742,8 @@
   "debut": 4733,
   "fin": 4748,
   "titre": "Discours sur la paix - Jean-Luc Mélenchon à La Souterraine",
-  "date": "2026-11-11"
+  "date": "2026-11-11",
+  "clip": true
  },
  {
   "id": "xZoKroZbxbA-5332",
@@ -714,7 +758,8 @@
   "debut": 5330,
   "fin": 5340,
   "titre": "Discours sur la paix - Jean-Luc Mélenchon à La Souterraine",
-  "date": "2026-11-11"
+  "date": "2026-11-11",
+  "clip": true
  },
  {
   "id": "ZdXVMq-_Cwk-192",
@@ -730,7 +775,8 @@
   "debut": 190,
   "fin": 198,
   "titre": "Maudite soit la guerre ! - Discours à Gentioux",
-  "date": "2026-11-11"
+  "date": "2026-11-11",
+  "clip": true
  },
  {
   "id": "ZdXVMq-_Cwk-414",
@@ -747,7 +793,8 @@
   "debut": 412,
   "fin": 426,
   "titre": "Maudite soit la guerre ! - Discours à Gentioux",
-  "date": "2026-11-11"
+  "date": "2026-11-11",
+  "clip": true
  },
  {
   "id": "ZdXVMq-_Cwk-591",
@@ -765,7 +812,8 @@
   "debut": 589,
   "fin": 603,
   "titre": "Maudite soit la guerre ! - Discours à Gentioux",
-  "date": "2026-11-11"
+  "date": "2026-11-11",
+  "clip": true
  },
  {
   "id": "9MxbK3UKLAM-801",
@@ -782,7 +830,8 @@
   "debut": 799,
   "fin": 811,
   "titre": "Introduction des journées économiques internationales de l'Institut La Boétie",
-  "date": "2026-05-30"
+  "date": "2026-05-30",
+  "clip": true
  },
  {
   "id": "-udVtPMgeHk-607",
@@ -797,7 +846,8 @@
   "debut": 605,
   "fin": 614,
   "titre": "Libération immédiate des prisonniers de la Flottille de la Liberté, levé du blocus !",
-  "date": "2025-06-09"
+  "date": "2025-06-09",
+  "clip": true
  },
  {
   "id": "-udVtPMgeHk-433",
@@ -813,7 +863,8 @@
   "debut": 431,
   "fin": 443,
   "titre": "Libération immédiate des prisonniers de la Flottille de la Liberté, levé du blocus !",
-  "date": "2025-06-09"
+  "date": "2025-06-09",
+  "clip": true
  },
  {
   "id": "3wEX-7q9l5o-325",
@@ -828,7 +879,8 @@
   "debut": 323,
   "fin": 333,
   "titre": "N’abandonnons pas le Soudan à son sort !",
-  "date": "2026-04-18"
+  "date": "2026-04-18",
+  "clip": true
  },
  {
   "id": "7l-OzKOGhwA-65",
@@ -843,7 +895,8 @@
   "debut": 63,
   "fin": 77,
   "titre": "Nous construisons une alternative par le combat intellectuel",
-  "date": "2026-04-10"
+  "date": "2026-04-10",
+  "clip": true
  },
  {
   "id": "7l-OzKOGhwA-235",
@@ -858,7 +911,8 @@
   "debut": 233,
   "fin": 245,
   "titre": "Nous construisons une alternative par le combat intellectuel",
-  "date": "2026-04-10"
+  "date": "2026-04-10",
+  "clip": true
  },
  {
   "id": "GWtpqIVyqo8-2124",
@@ -873,7 +927,8 @@
   "debut": 2122,
   "fin": 2138,
   "titre": "Macron doit s’en aller, au peuple de décider ! Discours de Jean-Luc Mélenchon à la Braderie de Lille",
-  "date": "2025-09-06"
+  "date": "2025-09-06",
+  "clip": true
  },
  {
   "id": "GWtpqIVyqo8-266",
@@ -889,7 +944,8 @@
   "debut": 264,
   "fin": 283,
   "titre": "Macron doit s’en aller, au peuple de décider ! Discours de Jean-Luc Mélenchon à la Braderie de Lille",
-  "date": "2025-09-06"
+  "date": "2025-09-06",
+  "clip": true
  },
  {
   "id": "Hi1A5E2mqH8-2951",
@@ -906,7 +962,8 @@
   "debut": 2949,
   "fin": 2963,
   "titre": "Meeting à Toulouse avec Jean-Luc Mélenchon, François Piquemal, Ada Colau et Anissa Benyoub",
-  "date": "2026-01-22"
+  "date": "2026-01-22",
+  "clip": true
  },
  {
   "id": "Hi1A5E2mqH8-5909",
@@ -921,7 +978,8 @@
   "debut": 5907,
   "fin": 5915,
   "titre": "Meeting à Toulouse avec Jean-Luc Mélenchon, François Piquemal, Ada Colau et Anissa Benyoub",
-  "date": "2026-01-22"
+  "date": "2026-01-22",
+  "clip": true
  },
  {
   "id": "Hi1A5E2mqH8-6161",
@@ -936,7 +994,8 @@
   "debut": 6159,
   "fin": 6178,
   "titre": "Meeting à Toulouse avec Jean-Luc Mélenchon, François Piquemal, Ada Colau et Anissa Benyoub",
-  "date": "2026-01-22"
+  "date": "2026-01-22",
+  "clip": true
  },
  {
   "id": "Hi1A5E2mqH8-4899",
@@ -952,7 +1011,8 @@
   "debut": 4897,
   "fin": 4912,
   "titre": "Meeting à Toulouse avec Jean-Luc Mélenchon, François Piquemal, Ada Colau et Anissa Benyoub",
-  "date": "2026-01-22"
+  "date": "2026-01-22",
+  "clip": true
  },
  {
   "id": "KWpGgsROkPk-3345",
@@ -967,7 +1027,8 @@
   "debut": 3343,
   "fin": 3351,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
-  "date": "2025-07-09"
+  "date": "2025-07-09",
+  "clip": true
  },
  {
   "id": "Uk3Pj2i0vIY-554",
@@ -982,7 +1043,8 @@
   "debut": 552,
   "fin": 568,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique aux #Amfis2025",
-  "date": "2025-08-22"
+  "date": "2025-08-22",
+  "clip": true
  },
  {
   "id": "Uk3Pj2i0vIY-4623",
@@ -998,7 +1060,8 @@
   "debut": 4621,
   "fin": 4631,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique aux #Amfis2025",
-  "date": "2025-08-22"
+  "date": "2025-08-22",
+  "clip": true
  },
  {
   "id": "Uk3Pj2i0vIY-3682",
@@ -1013,7 +1076,8 @@
   "debut": 3680,
   "fin": 3700,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique aux #Amfis2025",
-  "date": "2025-08-22"
+  "date": "2025-08-22",
+  "clip": true
  },
  {
   "id": "VYi3oSnUrn0-702",
@@ -1028,7 +1092,8 @@
   "debut": 700,
   "fin": 709,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
-  "date": "2026-02-17"
+  "date": "2026-02-17",
+  "clip": true
  },
  {
   "id": "YjwTugNGLaQ-385",
@@ -1043,7 +1108,8 @@
   "debut": 383,
   "fin": 397,
   "titre": "La francophonie est un espace de créolisation",
-  "date": "2025-06-23"
+  "date": "2025-06-23",
+  "clip": true
  },
  {
   "id": "YjwTugNGLaQ-318",
@@ -1059,7 +1125,8 @@
   "debut": 316,
   "fin": 330,
   "titre": "La francophonie est un espace de créolisation",
-  "date": "2025-06-23"
+  "date": "2025-06-23",
+  "clip": true
  },
  {
   "id": "YjwTugNGLaQ-1236",
@@ -1074,7 +1141,8 @@
   "debut": 1234,
   "fin": 1245,
   "titre": "La francophonie est un espace de créolisation",
-  "date": "2025-06-23"
+  "date": "2025-06-23",
+  "clip": true
  },
  {
   "id": "avBMMTBAYwQ-245",
@@ -1089,7 +1157,8 @@
   "debut": 243,
   "fin": 253,
   "titre": "🇱🇧 Pour le Liban libre, nous devons agir !",
-  "date": "2026-04-19"
+  "date": "2026-04-19",
+  "clip": true
  },
  {
   "id": "avBMMTBAYwQ-520",
@@ -1104,7 +1173,8 @@
   "debut": 518,
   "fin": 534,
   "titre": "🇱🇧 Pour le Liban libre, nous devons agir !",
-  "date": "2026-04-19"
+  "date": "2026-04-19",
+  "clip": true
  },
  {
   "id": "fqcZOo4JJhA-126",
@@ -1120,7 +1190,8 @@
   "debut": 124,
   "fin": 137,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
-  "date": "2025-08-29"
+  "date": "2025-08-29",
+  "clip": true
  },
  {
   "id": "fqcZOo4JJhA-484",
@@ -1137,7 +1208,8 @@
   "debut": 482,
   "fin": 495,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
-  "date": "2025-08-29"
+  "date": "2025-08-29",
+  "clip": true
  },
  {
   "id": "g_n9ZbaceEA-4237",
@@ -1153,7 +1225,8 @@
   "debut": 4235,
   "fin": 4246,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
-  "date": "2026-03-18"
+  "date": "2026-03-18",
+  "clip": true
  },
  {
   "id": "p4T6m8yj0bw-2699",
@@ -1169,7 +1242,8 @@
   "debut": 2697,
   "fin": 2708,
   "titre": "Allocution des vœux 2026 à Villeurbanne avec Gabriel Amard",
-  "date": "2026-01-09"
+  "date": "2026-01-09",
+  "clip": true
  },
  {
   "id": "p4T6m8yj0bw-4058",
@@ -1186,7 +1260,8 @@
   "debut": 4056,
   "fin": 4068,
   "titre": "Allocution des vœux 2026 à Villeurbanne avec Gabriel Amard",
-  "date": "2026-01-09"
+  "date": "2026-01-09",
+  "clip": true
  },
  {
   "id": "tu_ztOwoojQ-304",
@@ -1203,7 +1278,8 @@
   "debut": 302,
   "fin": 324,
   "titre": "Meeting « Macron, destitution ! » à la Fête de l'Humanité",
-  "date": "2025-09-13"
+  "date": "2025-09-13",
+  "clip": true
  },
  {
   "id": "tu_ztOwoojQ-1324",
@@ -1219,7 +1295,8 @@
   "debut": 1322,
   "fin": 1330,
   "titre": "Meeting « Macron, destitution ! » à la Fête de l'Humanité",
-  "date": "2025-09-13"
+  "date": "2025-09-13",
+  "clip": true
  },
  {
   "id": "tu_ztOwoojQ-2224",
@@ -1252,7 +1329,8 @@
   "debut": 85,
   "fin": 93,
   "titre": "Saint-Denis, « ville des rois morts et du peuple vivant » ? Le voici, devant nous !",
-  "date": "2026-03-20"
+  "date": "2026-03-20",
+  "clip": true
  },
  {
   "id": "uSjGIGpJxE8-232",
@@ -1267,7 +1345,8 @@
   "debut": 230,
   "fin": 238,
   "titre": "Saint-Denis, « ville des rois morts et du peuple vivant » ? Le voici, devant nous !",
-  "date": "2026-03-20"
+  "date": "2026-03-20",
+  "clip": true
  },
  {
   "id": "vj0nzZttl80-58",
@@ -1282,7 +1361,8 @@
   "debut": 56,
   "fin": 67,
   "titre": "Trump/Venezuela - La servilité produit la guerre.",
-  "date": "2026-01-03"
+  "date": "2026-01-03",
+  "clip": true
  },
  {
   "id": "zGVTGnzGBMc-1449",
@@ -1297,7 +1377,8 @@
   "debut": 1447,
   "fin": 1461,
   "titre": "Conférence de Jean-Luc Mélenchon sur la situation géopolitique au Proche-Orient",
-  "date": "2025-06-18"
+  "date": "2025-06-18",
+  "clip": true
  },
  {
   "id": "zGVTGnzGBMc-3290",
@@ -1312,7 +1393,8 @@
   "debut": 3288,
   "fin": 3297,
   "titre": "Conférence de Jean-Luc Mélenchon sur la situation géopolitique au Proche-Orient",
-  "date": "2025-06-18"
+  "date": "2025-06-18",
+  "clip": true
  },
  {
   "id": "Yc46p2zQZxY-828",
@@ -1328,7 +1410,8 @@
   "debut": 826,
   "fin": 839,
   "titre": "Discours de Jean-Luc Mélenchon à la Convention pour les élections municipales 2026",
-  "date": "2025-11-23"
+  "date": "2025-11-23",
+  "clip": true
  },
  {
   "id": "Yc46p2zQZxY-169",
@@ -1343,7 +1426,8 @@
   "debut": 167,
   "fin": 180,
   "titre": "Discours de Jean-Luc Mélenchon à la Convention pour les élections municipales 2026",
-  "date": "2025-11-23"
+  "date": "2025-11-23",
+  "clip": true
  },
  {
   "id": "fl10wIW1Mi8-3924",
@@ -1360,7 +1444,8 @@
   "debut": 3922,
   "fin": 3931,
   "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
-  "date": "2026-06-18"
+  "date": "2026-06-18",
+  "clip": true
  },
  {
   "id": "mAqSImdoNus-2584",
@@ -1391,7 +1476,8 @@
   "debut": 2910,
   "fin": 2920,
   "titre": "Meeting avec Jean-Luc Mélenchon et Sébastien Delogu à Marseille !",
-  "date": "2026-03-07"
+  "date": "2026-03-07",
+  "clip": true
  },
  {
   "id": "MJSjtM8p4R0-5085",
@@ -1408,7 +1494,8 @@
   "debut": 5083,
   "fin": 5093,
   "titre": "Meeting avec Jean-Luc Mélenchon et Sophia Chikirou à Paris !",
-  "date": "2026-03-09"
+  "date": "2026-03-09",
+  "clip": true
  },
  {
   "id": "WubxEpIF04Q-4452",
@@ -1423,7 +1510,8 @@
   "debut": 4450,
   "fin": 4460,
   "titre": "Meeting avec Jean-Luc Mélenchon et Lahouaria Addouche à Lille !",
-  "date": "2026-03-19"
+  "date": "2026-03-19",
+  "clip": true
  },
  {
   "id": "oiTzU8-XyLE-4001",
@@ -1440,7 +1528,8 @@
   "debut": 3999,
   "fin": 4011,
   "titre": "Meeting avec Jean-Luc Mélenchon, Anaïs Belouassa-Cherifi et Florestan Groult à Lyon !",
-  "date": "2026-02-26"
+  "date": "2026-02-26",
+  "clip": true
  },
  {
   "id": "9rvQhMbLY-o-1782",
@@ -1457,7 +1546,8 @@
   "debut": 1780,
   "fin": 1790,
   "titre": "Meeting de Jean-Luc Mélenchon à Charleville-Mézières",
-  "date": "2025-12-04"
+  "date": "2025-12-04",
+  "clip": true
  },
  {
   "id": "0rr1DG3eOho-3162",
@@ -1472,7 +1562,8 @@
   "debut": 3160,
   "fin": 3169,
   "titre": "Meeting avec Bally Bagayoko, Eric Coquerel et Jean-Luc Mélenchon à Saint-Denis !",
-  "date": "2026-03-11"
+  "date": "2026-03-11",
+  "clip": true
  },
  {
   "id": "0rr1DG3eOho-5792",
@@ -1488,7 +1579,8 @@
   "debut": 5790,
   "fin": 5804,
   "titre": "Meeting avec Bally Bagayoko, Eric Coquerel et Jean-Luc Mélenchon à Saint-Denis !",
-  "date": "2026-03-11"
+  "date": "2026-03-11",
+  "clip": true
  },
  {
   "id": "1dkY_JVFx9I-2486",
@@ -1504,7 +1596,8 @@
   "debut": 2484,
   "fin": 2500,
   "titre": "🔴 Meeting de Jean-Luc Mélenchon à Saint-Denis",
-  "date": "2026-06-07"
+  "date": "2026-06-07",
+  "clip": true
  },
  {
   "id": "1lpTaP3XlpY-2200",
@@ -1519,7 +1612,8 @@
   "debut": 2198,
   "fin": 2208,
   "titre": "Meeting avec Jean-Luc Mélenchon, Imane El Hamzaoui, Jérôme Legavre et Nezha Barhandi",
-  "date": "2025-10-16"
+  "date": "2025-10-16",
+  "clip": true
  },
  {
   "id": "1lpTaP3XlpY-4463",
@@ -1537,7 +1631,8 @@
   "debut": 4461,
   "fin": 4472,
   "titre": "Meeting avec Jean-Luc Mélenchon, Imane El Hamzaoui, Jérôme Legavre et Nezha Barhandi",
-  "date": "2025-10-16"
+  "date": "2025-10-16",
+  "clip": true
  },
  {
   "id": "1lpTaP3XlpY-5306",
@@ -1553,7 +1648,8 @@
   "debut": 5304,
   "fin": 5313,
   "titre": "Meeting avec Jean-Luc Mélenchon, Imane El Hamzaoui, Jérôme Legavre et Nezha Barhandi",
-  "date": "2025-10-16"
+  "date": "2025-10-16",
+  "clip": true
  },
  {
   "id": "1lpTaP3XlpY-5965",
@@ -1570,7 +1666,8 @@
   "debut": 5963,
   "fin": 5970,
   "titre": "Meeting avec Jean-Luc Mélenchon, Imane El Hamzaoui, Jérôme Legavre et Nezha Barhandi",
-  "date": "2025-10-16"
+  "date": "2025-10-16",
+  "clip": true
  },
  {
   "id": "7l-OzKOGhwA-861",
@@ -1585,7 +1682,8 @@
   "debut": 859,
   "fin": 875,
   "titre": "Nous construisons une alternative par le combat intellectuel",
-  "date": "2026-04-10"
+  "date": "2026-04-10",
+  "clip": true
  },
  {
   "id": "9rvQhMbLY-o-4649",
@@ -1602,7 +1700,8 @@
   "debut": 4647,
   "fin": 4661,
   "titre": "Meeting de Jean-Luc Mélenchon à Charleville-Mézières",
-  "date": "2025-12-04"
+  "date": "2025-12-04",
+  "clip": true
  },
  {
   "id": "Bt9716Hmfi4-3379",
@@ -1617,7 +1716,8 @@
   "debut": 3377,
   "fin": 3398,
   "titre": "Meeting avec Jean-Luc Mélenchon et Guillaume Lescaut à Aubervilliers !",
-  "date": "2026-02-03"
+  "date": "2026-02-03",
+  "clip": true
  },
  {
   "id": "Bt9716Hmfi4-5690",
@@ -1873,7 +1973,8 @@
   "debut": 3856,
   "fin": 3865,
   "titre": "Meeting avec Jean-Luc Mélenchon, Anaïs Belouassa-Cherifi et Florestan Groult à Lyon !",
-  "date": "2026-02-26"
+  "date": "2026-02-26",
+  "clip": true
  },
  {
   "id": "SiEw3LGHqAA-2308",
