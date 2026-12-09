@@ -22,8 +22,10 @@
 <link rel="dns-prefetch" href="https://googlevideo.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<!-- polices chargées sans bloquer l'affichage -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div class="fond" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -49,7 +51,7 @@
 
     <article class="carte" id="carte">
       <span class="guillemet" aria-hidden="true">“</span>
-      <blockquote id="texte" class="texte"></blockquote>
+      <blockquote id="texte" class="texte" aria-live="polite"></blockquote>
       <canvas id="meme" width="1080" height="1080" aria-label="Mème de la citation"></canvas>
       <footer class="source">
         <span class="qui">Jean-Luc Mélenchon</span>
@@ -66,6 +68,7 @@
       <button class="btn mode-meme-seul" id="telecharger">⬇ Télécharger le mème</button>
     </div>
 
+    <a class="defi-cta" id="defiCta" href="#/jeu" hidden><span>🎯</span> <b>Défi du jour</b> : retrouve 5 mots manquants. Le même pour tout le monde. <i>Jouer →</i></a>
     <div class="contexte" id="contexte" hidden></div>
     <div class="video replie" id="video">
       <div class="ecran"><div id="ytLecteur"></div><button class="ecran-revoir" id="exRevoirEcran" type="button" aria-label="Revoir l'extrait depuis le début">↺ Revoir</button></div>
@@ -99,8 +102,8 @@
     <ol class="histo" id="histo"></ol>
   </section>
   <section id="vueJeu" class="vue" hidden>
-    <h2 class="titre-vue">Le mot manquant</h2>
-    <p class="intro">Un mot a disparu de la citation. Retrouve-le ! 10 questions, toutes tirées des discours.</p>
+    <h2 class="titre-vue" id="jeuTitre">Le mot manquant</h2>
+    <p class="intro" id="jeuIntro">Un mot a disparu de la citation. Retrouve-le !</p>
     <div class="jeu-score" id="jeuScore"></div>
     <article class="carte jeu-carte" id="jeuCarte">
       <blockquote class="texte jeu-texte" id="jeuTexte"></blockquote>
@@ -125,8 +128,8 @@
 
 <div class="toast" id="toast" role="status"></div>
 <!-- lecteur.js avant app.js : app.js s'en sert dès le démarrage -->
-<script src="lecteur.js?v=5"></script>
-<script src="app.js?v=5"></script>
-<script src="jeu.js?v=6"></script>
+<script src="lecteur.js?v=6"></script>
+<script src="app.js?v=6"></script>
+<script src="jeu.js?v=7"></script>
 </body>
 </html>
