@@ -51,6 +51,7 @@ function afficher(i, etiquette) {
     return `<span class="m${FORTS.test(nu) ? " fort" : ""}" style="animation-delay:${Math.min(k * 28, 900)}ms">${echappe(m)}</span>`;
   }).join(" ");
   const src = $("#source");
+  $("#meme").setAttribute("aria-label", `Mème : « ${c.texte} »`);
   src.textContent = `${c.titre} · ${dateFr(c.date)} · à ${hms(c.debut)}`;
   src.href = ytLien(c);
   Lecteur.preparer(c);
@@ -254,7 +255,18 @@ function sortir(sens, puis) {
   }, 200);
 }
 const suivante = () => sortir(-1, nouvelleAuHasard);
-const precedente = () => sortir(1, () => history.back());
+/* « Précédente » ne revient en arrière que dans le site : sur la première page vue, history.back() faisait quitter Tribun du jour. */
+let profondeur = -1;
+function rebond() {
+  const carte = $("#carte");
+  carte.style.transition = "transform .3s cubic-bezier(.2,.8,.2,1)";
+  carte.style.transform = "";
+  carte.classList.remove("secoue"); void carte.offsetWidth; carte.classList.add("secoue");
+}
+const precedente = () => {
+  if ((history.state && history.state.d) > 0) sortir(1, () => history.back());
+  else { rebond(); toast("Pas de citation avant celle-ci. 🎲 pour une autre !"); }
+};
 function glisser() {
   const carte = $("#carte");
   let x0 = null, y0 = 0, dx = 0;
@@ -276,6 +288,8 @@ function glisser() {
 
 /* ---------- Navigation ---------- */
 function route() {
+  if (!history.state || typeof history.state.d !== "number") history.replaceState({ d: profondeur + 1 }, "");
+  profondeur = history.state.d;
   const [, vue = "jour", n] = location.hash.split("/");
   document.querySelectorAll(".onglets a").forEach((a) => a.classList.toggle("actif", a.dataset.vue === (vue === "c" ? "" : vue)));
   const toutes = vue === "toutes", histo = vue === "historique", jeu = vue === "jeu";
@@ -289,7 +303,7 @@ function route() {
   const i = trouve(n);
   const jourDe = (k) => Object.keys(CAL).filter((j) => CAL[j] === C[k].id && j <= jourParis()).sort().pop();
   if (vue === "hasard") {
-    if (i < 0) { history.replaceState(null, "", `#/hasard/${encodeURIComponent(C[auHasard()].id)}`); return route(); }
+    if (i < 0) { history.replaceState(history.state, "", `#/hasard/${encodeURIComponent(C[auHasard()].id)}`); return route(); }
     afficher(i, `Au hasard · <b>n°${i + 1}</b>`);
   } else if (vue === "c" && i > -1) {
     const j = jourDe(i);
@@ -299,6 +313,7 @@ function route() {
     afficher(indexDuJour(), `Citation du jour · <b>${jour}</b>`);
   }
   $("#autre").textContent = vue === "hasard" ? "🎲 Une autre" : "🎲 Au hasard";
+  $("#defiCta").hidden = vue !== "jour" || !window.Jeu || Jeu.defiFait();
 }
 
 function toast(t) {
