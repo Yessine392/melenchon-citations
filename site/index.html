@@ -25,7 +25,7 @@
 <!-- polices chargées sans bloquer l'affichage -->
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <div class="fond" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -63,6 +63,7 @@
       <button class="btn principal" id="voir">▶ Voir l'extrait</button>
       <button class="btn" id="autre">🎲 Une autre</button>
       <button class="btn" id="partager">↗ Partager</button>
+      <button class="btn" id="image" title="Image au format story (Instagram, WhatsApp…)">🖼 En image</button>
       <button class="btn" id="fav" aria-pressed="false">♡ Favori</button>
       <button class="btn" id="ctxBtn" aria-expanded="false">📜 Contexte</button>
       <button class="btn mode-meme-seul" id="telecharger">⬇ Télécharger le mème</button>
@@ -83,6 +84,7 @@
         <a class="ex-btn texte" id="exYt" target="_blank" rel="noopener" title="Ouvrir sur YouTube">YouTube ↗</a>
       </div>
     </div>
+    <section class="meme-discours" id="memeDiscours" hidden aria-label="Autres citations du même discours"></section>
     <p class="astuce">Raccourcis : <kbd>Espace</kbd> ou <kbd>→</kbd> au hasard · <kbd>←</kbd> précédente · <kbd>M</kbd> mode mème · <kbd>V</kbd> extrait · <kbd>R</kbd> revoir l'extrait</p>
     <p class="astuce-mobile">Glisse la carte ← pour une autre citation, → pour revenir.</p>
   </section>
@@ -129,7 +131,7 @@
 <div class="toast" id="toast" role="status"></div>
 <!-- lecteur.js avant app.js : app.js s'en sert dès le démarrage -->
 <script src="lecteur.js?v=6"></script>
-<script src="app.js?v=6"></script>
-<script src="jeu.js?v=7"></script>
+<script src="app.js?v=7"></script>
+<script src="jeu.js?v=8"></script>
 </body>
 </html>

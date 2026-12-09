@@ -153,6 +153,7 @@ kbd { padding: 2px 7px; border-radius: 6px; border: 1px solid var(--bord); backg
 .jeu-score span { padding: 7px 13px; border-radius: 999px; background: var(--carte); border: 1px solid var(--bord); font-weight: 800; font-size: 14px; }
 .jeu-score .serie { color: #ffb020; }
 .jeu-score .defi { background: var(--rouge); border-color: var(--rouge); color: #fff; }
+.jeu-fin .prochain { margin: -8px 0 20px; color: var(--pale); font-weight: 600; font-variant-numeric: tabular-nums; }
 .jeu-fin .carres { font-size: clamp(26px, 7vw, 36px); letter-spacing: 4px; margin-top: 8px; }
 .defi-cta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; margin-top: 18px; padding: 14px 18px; border-radius: 18px; text-decoration: none; font-size: 15px; color: var(--pale);
   background: linear-gradient(100deg, rgba(255,46,77,.22), rgba(123,60,255,.18)); border: 1px solid rgba(255,107,154,.45); transition: transform .15s, border-color .2s; animation: entre .4s ease; }
@@ -220,3 +221,13 @@ body.meme .logo { font-family: "Comic Sans MS", cursive; color: #ffe600; text-sh
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .texte .m { opacity: 1; filter: none; transform: none; }
 }
+
+/* Du même discours */
+.meme-discours { margin-top: 28px; }
+.meme-discours h3 { margin: 0 0 12px; font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: var(--rose); }
+.meme-discours h3 small { display: block; margin-top: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--pale); }
+.meme-discours .rangee { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: thin; }
+.meme-discours .mini { flex: 0 0 min(300px, 78%); margin: 0; scroll-snap-align: start; }
+.meme-discours .mini p { font-size: 16px; }
+body.meme .meme-discours .mini { background: #fff; color: #000; border: 3px solid #000; box-shadow: 4px 4px 0 #000; border-radius: 10px; }
+body.meme .meme-discours .mini small { color: #444; }

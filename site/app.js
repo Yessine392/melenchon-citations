@@ -55,6 +55,7 @@ function afficher(i, etiquette) {
   src.textContent = `${c.titre} · ${dateFr(c.date)} · à ${hms(c.debut)}`;
   src.href = ytLien(c);
   Lecteur.preparer(c);
+  memeDiscours(c);
   $("#contexte").hidden = true;
   $("#ctxBtn").setAttribute("aria-expanded", "false");
   majFavori();
@@ -63,6 +64,78 @@ function afficher(i, etiquette) {
 }
 
 function voirExtrait() { Lecteur.basculerAffichage(); }
+
+/* ---------- Du même discours ---------- */
+function memeDiscours(c) {
+  const autres = C.filter((x) => x.video === c.video && x.id !== c.id).sort((a, b) => a.debut - b.debut);
+  const box = $("#memeDiscours");
+  box.hidden = !autres.length;
+  if (!autres.length) return;
+  box.innerHTML = `<h3>Du même discours <small>${autres.length + 1} citations · ${echappe(c.titre)}</small></h3><div class="rangee">` +
+    autres.map((x) => `<a class="mini" href="#/c/${encodeURIComponent(x.id)}"><p>« ${echappe(x.texte)} »</p><small>à ${hms(x.debut)}</small></a>`).join("") + "</div>";
+}
+
+/* ---------- Partager en image (format story 1080×1920) ---------- */
+async function imageStory(c) {
+  const cv = document.createElement("canvas"), W = 1080, H = 1920;
+  cv.width = W; cv.height = H;
+  const ctx = cv.getContext("2d");
+  await Promise.all([document.fonts.load("800 80px 'Bricolage Grotesque'"), document.fonts.load("80px Anton")]).catch(() => {});
+  ctx.fillStyle = "#0b0710"; ctx.fillRect(0, 0, W, H);
+  for (const [x, y, r, col] of [[120, 260, 900, "255,46,77"], [980, 1700, 1000, "123,60,255"], [700, 900, 500, "255,138,0"]]) {
+    const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, `rgba(${col},.55)`); g.addColorStop(1, `rgba(${col},0)`);
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  }
+  const M = 96, largeur = W - 2 * M;
+  // texte : la plus grande taille qui tient dans la zone
+  let taille = 110, ls;
+  for (; taille > 40; taille -= 4) {
+    ctx.font = `800 ${taille}px 'Bricolage Grotesque', system-ui, sans-serif`;
+    ls = lignes(ctx, c.texte, largeur);
+    if (ls.length * taille * 1.15 <= 980) break;
+  }
+  const hTexte = ls.length * taille * 1.15;
+  let y = Math.max(520, (H - hTexte) / 2 - 40);
+  ctx.fillStyle = "#ff2e4d"; ctx.font = "700 340px Georgia, 'Times New Roman', serif"; ctx.textBaseline = "alphabetic"; ctx.textAlign = "left";
+  ctx.fillText("“", M - 20, y + 120);
+  ctx.textBaseline = "top"; ctx.font = `800 ${taille}px 'Bricolage Grotesque', system-ui, sans-serif`;
+  for (const l of ls) {
+    let x = M;
+    for (const mot of l.split(" ")) {
+      ctx.fillStyle = FORTS.test(mot.replace(/[^\p{L}-]/gu, "")) ? "#ff2e4d" : "#f6f1ea";
+      ctx.fillText(mot, x, y);
+      x += ctx.measureText(mot + " ").width;
+    }
+    y += taille * 1.15;
+  }
+  y += 50;
+  ctx.fillStyle = "#f6f1ea"; ctx.font = "800 44px 'Bricolage Grotesque', sans-serif";
+  ctx.fillText("— Jean-Luc Mélenchon", M, y);
+  ctx.fillStyle = "#b9adc4"; ctx.font = "400 34px 'Bricolage Grotesque', sans-serif";
+  lignes(ctx, `${c.titre} · ${dateFr(c.date)}`, largeur).slice(0, 3).forEach((l, k) => ctx.fillText(l, M, y + 66 + k * 44));
+  ctx.textAlign = "center"; ctx.fillStyle = "#f6f1ea"; ctx.font = "64px Anton, Impact, sans-serif";
+  ctx.fillText("TRIBUN DU JOUR", W / 2, H - 220);
+  ctx.fillStyle = "#ff6b9a"; ctx.font = "600 32px 'Bricolage Grotesque', sans-serif";
+  ctx.fillText(`${location.host} · l'extrait vidéo y est`, W / 2, H - 140);
+  return new Promise((ok) => cv.toBlob(ok, "image/png"));
+}
+async function partagerImage() {
+  const c = C[courant], bouton = $("#image");
+  bouton.disabled = true;
+  try {
+    const blob = await imageStory(c);
+    const fichier = new File([blob], `tribun-du-jour-${c.id}.png`, { type: "image/png" });
+    if (navigator.canShare && navigator.canShare({ files: [fichier] })) {
+      try { await navigator.share({ files: [fichier], text: `« ${c.texte} » — Jean-Luc Mélenchon\n${location.origin}/c/${encodeURIComponent(c.id)}` }); return; }
+      catch (e) { if (e.name === "AbortError") return; }
+    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = fichier.name; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    toast("Image téléchargée 🖼");
+  } finally { bouton.disabled = false; }
+}
 
 /* ---------- Mode mème ---------- */
 const miniatures = {};
@@ -338,6 +411,7 @@ async function demarrer() {
   $("#voir").onclick = voirExtrait;
   $("#autre").onclick = suivante;
   $("#partager").onclick = partager;
+  $("#image").onclick = partagerImage;
   $("#telecharger").onclick = telecharger;
   $("#fav").onclick = basculerFavori;
   $("#ctxBtn").onclick = contexte;
