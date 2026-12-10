@@ -192,11 +192,29 @@ const Jeu = (() => {
     $("#jeuScore").innerHTML = serie ? `<span class="serie">🔥 ${serie} jour${serie > 1 ? "s" : ""} d'affilée</span>` : "";
     $("#jeuCarte").hidden = true; $("#jeuChoix").hidden = true; $("#jeuSuite").hidden = true;
     $("#jeuFin").innerHTML = `<div class="note">${d.score}/${d.n}</div><div class="carres" aria-label="${d.score} bonnes réponses sur ${d.n}">${carres(d.grille)}</div>` +
-      `<p class="verdict">${verdict}</p>` +
+      `<p class="verdict">${verdict}</p><p class="prochain" id="prochain"></p>` +
       `<div class="actions"><button class="btn principal" id="jeuPartager">↗ Partager mon résultat</button><button class="btn" id="jeuLibre">🎲 Partie libre (${TOURS} questions)</button></div>`;
     $("#jeuFin").hidden = false;
     $("#jeuPartager").onclick = () => partagerTexte(`Tribun du jour · Défi du ${jour}\n${carres(d.grille)} ${d.score}/${d.n}${serie > 1 ? ` · 🔥 ${serie} jours` : ""}`, `${location.origin}/#/jeu`);
     $("#jeuLibre").onclick = () => nouvellePartie();
+    compteARebours();
+  }
+
+  /* Temps restant avant minuit à Paris, c'est-à-dire avant le prochain défi */
+  function compteARebours() {
+    clearInterval(compteARebours.t);
+    const maj = () => {
+      const el = $("#prochain");
+      if (!el || $("#jeuFin").hidden) return clearInterval(compteARebours.t);
+      if (!defiDuJour()) { clearInterval(compteARebours.t); el.innerHTML = `<button class="btn principal" id="jeuNouveau">🎯 Le nouveau défi est prêt !</button>`; $("#jeuNouveau").onclick = () => nouvellePartie(true); return; }
+      const p = Object.fromEntries(new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23" })
+        .formatToParts(new Date()).map((x) => [x.type, +x.value]));
+      const reste = 86400 - (p.hour * 3600 + p.minute * 60 + p.second);
+      const h = Math.floor(reste / 3600), m = Math.floor(reste % 3600 / 60);
+      el.textContent = `Prochain défi dans ${h ? h + " h " : ""}${h ? String(m).padStart(2, "0") : m} min`;
+    };
+    maj();
+    compteARebours.t = setInterval(maj, 20000);
   }
 
   function brancher() {
